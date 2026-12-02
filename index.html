@@ -1,11 +1,9 @@
-
-```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Md Wahidur Rahman | B.Sc. Computer Science &amp; Technology</title>
+  <title>Md Wahidur Rahman Nihal | B.Sc. Computer Science &amp; Technology</title>
   <meta name="description" content="Portfolio of Md Wahidur Rahman (Nihal) — B.Sc. Graduate in Computer Science &amp; Technology from Varendra University, Rajshahi, Bangladesh. Skilled in C, C++, Python, PHP, Web Development &amp; Databases." />
 
   <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
@@ -37,12 +35,21 @@
   </script>
 
   <style>
-    /* Base dark theme and typography setup */
+    /* Base dark theme, typography & sticky header scroll offset */
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
     body {
       background-color: #070b14;
       color: #f8fafc;
       font-family: 'Inter', sans-serif;
       overflow-x: hidden;
+    }
+
+    section[id] {
+      scroll-margin-top: 84px;
     }
 
     h1, h2, h3, .font-display {
@@ -102,13 +109,22 @@
   <!-- 1. Sticky Top Navigation Bar -->
   <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#070b14]/85 backdrop-blur-xl">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-      <!-- Brand Logo -->
+      <!-- Brand Photo Avatar & Name -->
       <a href="#top" class="group flex items-center gap-2.5 focus:outline-none">
-        <span class="flex h-9 w-9 items-center justify-center rounded-xl border border-emerald-500/35 bg-emerald-500/10 font-mono text-xs font-bold tracking-tight text-emerald-400 transition group-hover:border-emerald-400 group-hover:bg-emerald-500/20">
-          WRN
+        <span class="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full border border-emerald-400/45 bg-emerald-500/10 ring-2 ring-emerald-500/15 transition group-hover:border-emerald-400">
+          <img
+            src="profile.jpg"
+            alt="Md Wahidur Rahman Nihal"
+            style="object-fit: cover; object-position: top center;"
+            class="h-full w-full"
+            onerror="this.style.display='none'; document.getElementById('nav-avatar-fallback').classList.remove('hidden');"
+          />
+          <span id="nav-avatar-fallback" class="hidden font-mono text-[11px] font-bold tracking-tight text-emerald-400">
+            WRN
+          </span>
         </span>
         <span class="font-display text-sm font-bold tracking-wide text-slate-100">
-          Wahidur Rahman
+          Md Wahidur Rahman Nihal 
         </span>
       </a>
 
@@ -124,12 +140,12 @@
 
       <!-- CTA & Mobile Toggle -->
       <div class="flex items-center gap-2.5">
-        <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400">
+        <button type="button" data-scroll-target="#contact" class="contact-nav-btn inline-flex cursor-pointer items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400">
           <span>Contact Me</span>
           <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
           </svg>
-        </a>
+        </button>
 
         <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="inline-flex items-center justify-center rounded-xl border border-slate-800 bg-slate-900/90 p-2 text-slate-300 transition hover:bg-slate-800 hover:text-white md:hidden">
           <svg id="menu-icon-open" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -178,14 +194,14 @@
               <div class="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1120]">
                 <img
                   id="profile-photo"
-                  src="./profile.jpg"
+                  src="profile.jpg"
                   alt="Md Wahidur Rahman (Nihal) at Varendra University Campus"
                   style="object-fit: cover; object-position: top center;"
                   class="h-full w-full transition duration-500 hover:scale-[1.03]"
                   onerror="this.style.display='none'; document.getElementById('profile-fallback').classList.remove('hidden');"
                 />
 
-                <!-- Clean Fallback Monogram Card when ./profile.jpg is not present -->
+                <!-- Clean Fallback Monogram Card when profile.jpg is not present -->
                 <div id="profile-fallback" class="hidden flex h-full w-full flex-col items-center justify-center bg-gradient-to-b from-slate-900 via-[#0b1120] to-[#070b14] p-6 text-center">
                   <div class="relative flex h-28 w-28 items-center justify-center rounded-full border-2 border-sky-400/35 bg-gradient-to-br from-emerald-500/15 to-sky-400/15 shadow-inner">
                     <span class="font-display text-2xl font-extrabold tracking-widest text-white">WRN</span>
@@ -196,7 +212,7 @@
                     </span>
                   </div>
                   <p class="mt-5 font-display text-base font-bold text-white">Md Wahidur Rahman</p>
-                  <p class="mt-1 font-mono text-xs text-sky-400">B.Sc. CST • Varendra University</p>
+                  <p class="mt-1 font-mono text-xs text-sky-400">B.Sc. CST &bull; Varendra University</p>
                   <div class="mt-4 rounded-xl border border-slate-800 bg-slate-900/80 px-3 py-2">
                     <p class="font-mono text-[10px] text-slate-400">
                       Place <span class="text-emerald-400">profile.jpg</span> beside index.html to display photo
@@ -208,7 +224,7 @@
                 <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#070b14] via-[#070b14]/50 to-transparent"></div>
                 <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between rounded-xl border border-white/10 bg-[#070b14]/85 px-3.5 py-2.5 backdrop-blur-md">
                   <div class="flex items-center gap-2">
-                    <svg class="h-3.5 w-3.5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
                       <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
                     </svg>
@@ -229,7 +245,7 @@
                 <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
               </span>
               <span class="font-mono text-xs font-semibold tracking-wide text-sky-300">
-                B.Sc. Graduate • Computer Science &amp; Technology (2025)
+                B.Sc. Graduate &bull; Computer Science &amp; Technology (2025)
               </span>
             </div>
 
@@ -254,34 +270,35 @@
                 </svg>
               </a>
 
-              <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-[#0b1120] px-6 py-3.5 text-sm font-semibold text-white transition hover:border-sky-400/50 hover:bg-slate-800/80">
+              <button type="button" data-scroll-target="#contact" class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-700 bg-[#0b1120] px-6 py-3.5 text-sm font-semibold text-white transition hover:border-sky-400/50 hover:bg-slate-800/80">
                 <span>Contact Me</span>
-              </a>
+              </button>
             </div>
 
-            <!-- Hero Social Icon Links -->
+            <!-- Hero Social Icon Chips -->
             <div class="mt-9 flex flex-wrap items-center justify-center gap-2.5 lg:justify-start">
               <span class="mr-1 font-mono text-xs uppercase tracking-wider text-slate-500">Profiles:</span>
 
-              <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
-                <svg class="h-4 w-4 text-slate-100" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+              <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-200 transition hover:border-emerald-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
+                </svg>
                 <span>GitHub</span>
               </a>
 
-              <a href="https://www.linkedin.com/in/md-wahidur-rahman-nihal-866a992b8?trk=contact-info" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-sky-400/40 hover:text-white">
-                <svg class="h-4 w-4 text-sky-400" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <a href="https://www.linkedin.com/in/md-wahidur-rahman-nihal-866a992b8?trk=contact-info" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-200 transition hover:border-sky-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-sky-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
                 <span>LinkedIn</span>
               </a>
 
-              <a href="https://x.com/WahidurRah22181" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-slate-600 hover:text-white">
-                <svg class="h-3.5 w-3.5 text-slate-200" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <a href="https://x.com/WahidurRah22181" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-200 transition hover:border-slate-600 hover:text-white">
+                <svg class="h-3.5 w-3.5 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
                 <span>X</span>
               </a>
 
-              <a href="https://www.instagram.com/wr_nihal?hvrq=ZGd3NXh0a3o3cHVk" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-pink-400/40 hover:text-white">
-                <svg class="h-4 w-4 text-pink-400" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm4.25 3.75A4.75 4.75 0 1 1 7.25 12 4.75 4.75 0 0 1 12 7.25Zm0 1.5A3.25 3.25 0 1 0 15.25 12 3.25 3.25 0 0 0 12 8.75Zm5.38-2.63a1.12 1.12 0 1 1-1.12 1.12 1.12 1.12 0 0 1 1.12-1.12Z"/></svg>
-                <span>Instagram</span>
-              </a>
-
-              <a href="https://www.facebook.com/share/1CR9YV2hFK/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:border-blue-400/40 hover:text-white">
-                <svg class="h-4 w-4 text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-1
+              <a href="https://www.instagram.com/wr_nihal?hvrq=ZGd3NXh0a3o3cHVk" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-2 text-xs font-medium text-slate-200 transition hover:border-pink-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-pink-400" fill="curren
