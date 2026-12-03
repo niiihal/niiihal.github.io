@@ -1,2078 +1,1386 @@
-```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Md Wahidur Rahman | B.Sc. in Computer Science &amp; Engineering (CSE '25)</title>
-  <meta name="description" content="Portfolio of Md Wahidur Rahman — B.Sc. Graduate (2025) in Computer Science &amp; Technology / CSE from Varendra University, Rajshahi, Bangladesh. Skilled in C, C++, Python, PHP, Web Development &amp; Databases." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Wahidur Rahman | B.Sc. in Computer Science &amp; Engineering (CSE '25)</title>
+  <meta name="description" content="Portfolio of Md Wahidur Rahman — B.Sc. Graduate (2025) in Computer Science &amp; Technology / CSE from Varendra University, Rajshahi, Bangladesh. Skilled in C, C++, Python, PHP, Web Development &amp; Databases." />
 
-  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            obsidian: '#070b14',
-            navycard: '#0b1120',
-            slateborder: '#1e293b',
-            emeraldaccent: '#10b981',
-            cyanaccent: '#38bdf8',
-          },
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
-          },
-        },
-      },
-    };
-  </script>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#070b14',
+            navycard: '#0b1120',
+            slateborder: '#1e293b',
+            emeraldaccent: '#10b981',
+            cyanaccent: '#38bdf8',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
 
-  <style>
-    /* Base dark theme, fluid typography & multi-ratio responsive guards */
-    :root {
-      --header-h: clamp(64px, 8vh, 80px);
-    }
+  <style>
+    /* Base dark theme, fluid typography & multi-ratio responsive guards */
+    :root {
+      --header-h: clamp(64px, 8vh, 80px);
+    }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: calc(var(--header-h) + 16px);
-      overflow-x: clip;
-    }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 16px);
+      overflow-x: clip;
+    }
 
-    body {
-      background-color: #070b14;
-      color: #f8fafc;
-      font-family: 'Inter', sans-serif;
-      overflow-x: clip;
-      min-height: 100dvh;
-    }
+    body {
+      background-color: #070b14;
+      color: #f8fafc;
+      font-family: 'Inter', sans-serif;
+      overflow-x: clip;
+      min-height: 100dvh;
+    }
 
-    section[id] {
-      scroll-margin-top: calc(var(--header-h) + 16px);
-    }
+    section[id] {
+      scroll-margin-top: calc(var(--header-h) + 16px);
+    }
 
-    h1, h2, h3, .font-display {
-      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-      overflow-wrap: anywhere;
-    }
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      overflow-wrap: anywhere;
+    }
 
-    .hero-title {
-      font-size: clamp(2rem, 4.4vw, 3.65rem);
-      line-height: 1.12;
-    }
+    .hero-title {
+      font-size: clamp(2rem, 4.4vw, 3.65rem);
+      line-height: 1.12;
+    }
 
-    .section-title {
-      font-size: clamp(1.6rem, 3vw, 2.4rem);
-      line-height: 1.2;
-    }
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      line-height: 1.2;
+    }
 
-    /* Subtle architectural grid background */
-    .bg-grid-pattern {
-      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
-      background-size: clamp(32px, 4vw, 52px) clamp(32px, 4vw, 52px);
-    }
+    /* Subtle architectural grid background */
+    .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+      background-size: clamp(32px, 4vw, 52px) clamp(32px, 4vw, 52px);
+    }
 
-    /* Glassmorphic surface cards */
-    .glass-card {
-      background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(11, 17, 32, 0.95));
-      border: 1px solid rgba(30, 41, 59, 0.95);
-      backdrop-filter: blur(14px);
-      min-width: 0;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
-    }
+    /* Glassmorphic surface cards */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(11, 17, 32, 0.95));
+      border: 1px solid rgba(30, 41, 59, 0.95);
+      backdrop-filter: blur(14px);
+      min-width: 0;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
 
-    .glass-card:hover {
-      border-color: rgba(56, 189, 248, 0.38);
-      box-shadow: 0 18px 40px -14px rgba(16, 185, 129, 0.14);
-      transform: translateY(-2px);
-    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.38);
+      box-shadow: 0 18px 40px -14px rgba(16, 185, 129, 0.14);
+      transform: translateY(-2px);
+    }
 
-    /* Portrait frame styling across tall and wide screens */
-    .portrait-frame {
-      background: linear-gradient(155deg, rgba(30, 41, 59, 0.88), rgba(7, 11, 20, 0.96));
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      box-shadow: 0 28px 65px -15px rgba(2, 6, 23, 0.9), 0 0 40px -12px rgba(16, 185, 129, 0.22);
-      width: min(100%, clamp(260px, 34vw, 360px));
-    }
+    /* Portrait frame styling across tall and wide screens */
+    .portrait-frame {
+      background: linear-gradient(155deg, rgba(30, 41, 59, 0.88), rgba(7, 11, 20, 0.96));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      box-shadow: 0 28px 65px -15px rgba(2, 6, 23, 0.9), 0 0 40px -12px rgba(16, 185, 129, 0.22);
+      width: min(100%, clamp(260px, 34vw, 360px));
+    }
 
-    /* Smooth scroll reveal transition */
-    .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
+    /* Smooth scroll reveal transition */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
 
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-      .glass-card, .portrait-frame img {
-        transition: none;
-      }
-    }
-  </style>
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .glass-card, .portrait-frame img {
+        transition: none;
+      }
+    }
+  </style>
 </head>
 <body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
 
-  <!-- Ambient Background Glows -->
-  <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
-    <div class="absolute -top-48 left-1/2 -translate-x-1/2 h-[420px] w-[min(100vw,860px)] rounded-full bg-emerald-500/10 blur-[150px]"></div>
-    <div class="absolute top-72 right-[-120px] h-[360px] w-[360px] max-w-[80vw] rounded-full bg-sky-400/10 blur-[140px]"></div>
-    <div class="absolute bottom-20 left-[-120px] h-[320px] w-[320px] max-w-[80vw] rounded-full bg-indigo-500/10 blur-[140px]"></div>
-  </div>
+  <!-- Ambient Background Glows -->
+  <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+    <div class="absolute -top-48 left-1/2 -translate-x-1/2 h-[420px] w-[min(100vw,860px)] rounded-full bg-emerald-500/10 blur-[150px]"></div>
+    <div class="absolute top-72 right-[-120px] h-[360px] w-[360px] max-w-[80vw] rounded-full bg-sky-400/10 blur-[140px]"></div>
+    <div class="absolute bottom-20 left-[-120px] h-[320px] w-[320px] max-w-[80vw] rounded-full bg-indigo-500/10 blur-[140px]"></div>
+  </div>
 
-  <!-- 1. Sticky Top Navigation Bar -->
-  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#070b14]/85 backdrop-blur-xl">
-    <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3.5 py-3 sm:px-6 lg:px-8">
-      <!-- Dedicated Separate Avatar (avatar.jpg) & Brand Name -->
-      <a href="#top" class="group flex min-w-0 items-center gap-2.5 focus:outline-none">
-        <span class="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full border border-emerald-400/45 bg-emerald-500/10 ring-2 ring-emerald-500/15 transition group-hover:border-emerald-400">
-          <img
-            src="avatar.jpg"
-            alt="Wahidur Rahman Avatar"
-            style="object-fit: cover; object-position: top center;"
-            class="h-full w-full"
-            onerror="this.style.display='none'; document.getElementById('nav-avatar-fallback').classList.remove('hidden');"
-          />
-          <span id="nav-avatar-fallback" class="hidden font-mono text-[11px] font-bold tracking-tight text-emerald-400">
-            WRN
-          </span>
-        </span>
-        <span class="truncate font-display text-sm font-bold tracking-wide text-slate-100 sm:text-base">
-          Wahidur Rahman
-        </span>
-      </a>
+  <!-- 1. Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#070b14]/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3.5 py-3 sm:px-6 lg:px-8">
+      <!-- Dedicated Separate Avatar (avatar.jpg) & Brand Name -->
+      <a href="#top" class="group flex min-w-0 items-center gap-2.5 focus:outline-none">
+        <span class="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full border border-emerald-400/45 bg-emerald-500/10 ring-2 ring-emerald-500/15 transition group-hover:border-emerald-400">
+          <img
+            src="avatar.jpg"
+            alt="Wahidur Rahman Avatar"
+            style="object-fit: cover; object-position: top center;"
+            class="h-full w-full"
+            onerror="this.style.display='none'; document.getElementById('nav-avatar-fallback').classList.remove('hidden');"
+          />
+          <span id="nav-avatar-fallback" class="hidden font-mono text-[11px] font-bold tracking-tight text-emerald-400">
+            WRN
+          </span>
+        </span>
+        <span class="truncate font-display text-sm font-bold tracking-wide text-slate-100 sm:text-base">
+          Wahidur Rahman
+        </span>
+      </a>
 
-      <!-- Desktop & Tablet Smooth Scroll Links -->
-      <nav class="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Primary Navigation">
-        <a href="#about" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">About</a>
-        <a href="#education" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Education</a>
-        <a href="#skills" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Skills</a>
-        <a href="#projects" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Projects</a>
-        <a href="#achievements" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Achievements</a>
-        <a href="#contact" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Contact</a>
-      </nav>
+      <!-- Desktop & Tablet Smooth Scroll Links -->
+      <nav class="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Primary Navigation">
+        <a href="#about" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">About</a>
+        <a href="#education" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Education</a>
+        <a href="#skills" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Skills</a>
+        <a href="#projects" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Projects</a>
+        <a href="#achievements" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Achievements</a>
+        <a href="#contact" class="shrink-0 text-xs font-medium uppercase tracking-wider text-slate-400 transition hover:text-sky-400">Contact</a>
+      </nav>
 
-      <!-- CTA & Mobile/Tablet Menu Toggle -->
-      <div class="flex shrink-0 items-center gap-2">
-        <button type="button" data-scroll-target="#contact" class="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-emerald-500 px-3 py-2 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 sm:px-4">
-          <span>Contact Me</span>
-          <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
-          </svg>
-        </button>
+      <!-- CTA & Mobile/Tablet Menu Toggle -->
+      <div class="flex shrink-0 items-center gap-2">
+        <button type="button" data-scroll-target="#contact" class="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-emerald-500 px-3 py-2 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 sm:px-4">
+          <span>Contact Me</span>
+          <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+          </svg>
+        </button>
 
-        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="inline-flex cursor-pointer items-center justify-center rounded-xl border border-slate-800 bg-slate-900/90 p-2 text-slate-300 transition hover:bg-slate-800 hover:text-white lg:hidden">
-          <svg id="menu-icon-open" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-          <svg id="menu-icon-close" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-    </div>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="inline-flex cursor-pointer items-center justify-center rounded-xl border border-slate-800 bg-slate-900/90 p-2 text-slate-300 transition hover:bg-slate-800 hover:text-white lg:hidden">
+          <svg id="menu-icon-open" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
 
-    <!-- Mobile & Tablet Dropdown Navigation -->
-    <div id="mobile-menu" class="hidden border-t border-slate-800 bg-[#070b14]/95 px-4 py-4 backdrop-blur-xl lg:hidden">
-      <div class="mx-auto flex max-w-6xl flex-col space-y-1">
-        <a href="#about" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">About</a>
-        <a href="#education" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Education</a>
-        <a href="#skills" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Skills</a>
-        <a href="#projects" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Projects</a>
-        <a href="#achievements" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Achievements</a>
-        <a href="#contact" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-emerald-400 hover:bg-emerald-500/10">Contact</a>
-      </div>
-    </div>
-  </header>
+    <!-- Mobile & Tablet Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden border-t border-slate-800 bg-[#070b14]/95 px-4 py-4 backdrop-blur-xl lg:hidden">
+      <div class="mx-auto flex max-w-6xl flex-col space-y-1">
+        <a href="#about" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">About</a>
+        <a href="#education" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Education</a>
+        <a href="#skills" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Skills</a>
+        <a href="#projects" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Projects</a>
+        <a href="#achievements" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800/70 hover:text-white">Achievements</a>
+        <a href="#contact" class="mobile-nav-link rounded-lg px-3 py-2.5 text-sm font-medium text-emerald-400 hover:bg-emerald-500/10">Contact</a>
+      </div>
+    </div>
+  </header>
 
-  <main id="top" class="relative z-10 min-w-0">
-    <!-- 2. Hero Section -->
-    <section class="bg-grid-pattern relative border-b border-slate-800/70 py-10 sm:py-16 lg:py-20">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="grid items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
+  <main id="top" class="relative z-10 min-w-0">
+    <!-- 2. Hero Section -->
+    <section class="bg-grid-pattern relative border-b border-slate-800/70 py-10 sm:py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
 
-          <!-- Portrait Frame (Top on Mobile, Right on Desktop) -->
-          <div class="order-1 flex min-w-0 justify-center lg:order-2 lg:col-span-5 lg:justify-end">
-            <div class="portrait-frame relative rounded-3xl p-2.5 sm:p-3">
-              <!-- Architectural Window Header -->
-              <div class="mb-2 flex items-center justify-between gap-2 px-1.5">
-                <div class="flex items-center gap-1.5">
-                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
-                  <span class="h-2.5 w-2.5 rounded-full bg-indigo-400"></span>
-                </div>
-                <span class="truncate font-mono text-[11px] tracking-wider text-slate-400">profile.jpg</span>
-              </div>
+          <!-- Portrait Frame (Top on Mobile, Right on Desktop) -->
+          <div class="order-1 flex min-w-0 justify-center lg:order-2 lg:col-span-5 lg:justify-end">
+            <div class="portrait-frame relative rounded-3xl p-2.5 sm:p-3">
+              <!-- Architectural Window Header -->
+              <div class="mb-2 flex items-center justify-between gap-2 px-1.5">
+                <div class="flex items-center gap-1.5">
+                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-indigo-400"></span>
+                </div>
+                <span class="truncate font-mono text-[11px] tracking-wider text-slate-400">profile.jpg</span>
+              </div>
 
-              <!-- Adaptive Portrait Container -->
-              <div class="relative aspect-[3/4] max-h-[62dvh] w-full overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1120]">
-                <img
-                  id="profile-photo"
-                  src="profile.jpg"
-                  alt="Md Wahidur Rahman at Varendra University Campus"
-                  style="object-fit: cover; object-position: top center;"
-                  class="h-full w-full transition duration-500 hover:scale-[1.03]"
-                  onerror="this.style.display='none'; document.getElementById('profile-fallback').classList.remove('hidden');"
-                />
+              <!-- Adaptive Portrait Container -->
+              <div class="relative aspect-[3/4] max-h-[62dvh] w-full overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1120]">
+                <img
+                  id="profile-photo"
+                  src="profile.jpg"
+                  alt="Md Wahidur Rahman at Varendra University Campus"
+                  style="object-fit: cover; object-position: top center;"
+                  class="h-full w-full transition duration-500 hover:scale-[1.03]"
+                  onerror="this.style.display='none'; document.getElementById('profile-fallback').classList.remove('hidden');"
+                />
 
-                <!-- Clean Fallback Monogram Card when profile.jpg is not present -->
-                <div id="profile-fallback" class="hidden flex h-full w-full flex-col items-center justify-center bg-gradient-to-b from-slate-900 via-[#0b1120] to-[#070b14] p-5 text-center">
-                  <div class="relative flex h-24 w-24 items-center justify-center rounded-full border-2 border-sky-400/35 bg-gradient-to-br from-emerald-500/15 to-sky-400/15 shadow-inner">
-                    <span class="font-display text-2xl font-extrabold tracking-widest text-white">WRN</span>
-                  </div>
-                  <p class="mt-4 font-display text-base font-bold text-white">Md Wahidur Rahman</p>
-                  <p class="mt-1 font-mono text-xs text-sky-400">B.Sc. CSE &bull; Varendra University</p>
-                  <div class="mt-3 rounded-xl border border-slate-800 bg-slate-900/80 px-3 py-2">
-                    <p class="font-mono text-[10px] text-slate-400">
-                      Place <span class="text-emerald-400">profile.jpg</span> beside index.html
-                    </p>
-                  </div>
-                </div>
+                <!-- Clean Fallback Monogram Card when profile.jpg is not present -->
+                <div id="profile-fallback" class="hidden flex h-full w-full flex-col items-center justify-center bg-gradient-to-b from-slate-900 via-[#0b1120] to-[#070b14] p-5 text-center">
+                  <div class="relative flex h-24 w-24 items-center justify-center rounded-full border-2 border-sky-400/35 bg-gradient-to-br from-emerald-500/15 to-sky-400/15 shadow-inner">
+                    <span class="font-display text-2xl font-extrabold tracking-widest text-white">WRN</span>
+                  </div>
+                  <p class="mt-4 font-display text-base font-bold text-white">Md Wahidur Rahman</p>
+                  <p class="mt-1 font-mono text-xs text-sky-400">B.Sc. CSE &bull; Varendra University</p>
+                  <div class="mt-3 rounded-xl border border-slate-800 bg-slate-900/80 px-3 py-2">
+                    <p class="font-mono text-[10px] text-slate-400">
+                      Place <span class="text-emerald-400">profile.jpg</span> beside index.html
+                    </p>
+                  </div>
+                </div>
 
-                <!-- Bottom Gradient & Location Caption with CSE '25 Badge -->
-                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#070b14] via-[#070b14]/55 to-transparent"></div>
-                <div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-[#070b14]/85 px-3 py-2 backdrop-blur-md">
-                  <div class="flex min-w-0 items-center gap-1.5">
-                    <svg class="h-3.5 w-3.5 shrink-0 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                    </svg>
-                    <span class="truncate font-mono text-[11px] font-medium text-slate-200">Rajshahi, Bangladesh</span>
-                  </div>
-                  <span class="shrink-0 rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-400">CSE '25</span>
-                </div>
-              </div>
-            </div>
-          </div>
+                <!-- Bottom Gradient & Location Caption with CSE '25 Badge -->
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#070b14] via-[#070b14]/55 to-transparent"></div>
+                <div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-[#070b14]/85 px-3 py-2 backdrop-blur-md">
+                  <div class="flex min-w-0 items-center gap-1.5">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                    </svg>
+                    <span class="truncate font-mono text-[11px] font-medium text-slate-200">Rajshahi, Bangladesh</span>
+                  </div>
+                  <span class="shrink-0 rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-400">CSE '25</span>
+                </div>
+              </div>
+            </div>
+          </div>
 
-          <!-- Left Column: Credentials, Headline, Summary, CTAs & Socials -->
-          <div class="order-2 min-w-0 text-center lg:order-1 lg:col-span-7 lg:text-left">
-            <!-- Top Badge -->
-            <div class="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-sky-400/25 bg-sky-400/10 px-3.5 py-1.5">
-              <span class="relative flex h-2 w-2 shrink-0">
-                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-                <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
-              </span>
-              <span class="truncate font-mono text-[11px] font-semibold tracking-wide text-sky-300 sm:text-xs">
-                B.Sc. Graduate &bull; Computer Science &amp; Engineering (CSE '25)
-              </span>
-            </div>
+          <!-- Left Column: Credentials, Headline, Summary, CTAs & Socials -->
+          <div class="order-2 min-w-0 text-center lg:order-1 lg:col-span-7 lg:text-left">
+            <!-- Top Badge -->
+            <div class="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-sky-400/25 bg-sky-400/10 px-3.5 py-1.5">
+              <span class="relative flex h-2 w-2 shrink-0">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+              </span>
+              <span class="truncate font-mono text-[11px] font-semibold tracking-wide text-sky-300 sm:text-xs">
+                B.Sc. Graduate &bull; Computer Science &amp; Engineering (CSE '25)
+              </span>
+            </div>
 
-            <h1 class="hero-title font-display font-extrabold tracking-tight text-white">
-              Md Wahidur Rahman
-            </h1>
+            <h1 class="hero-title font-display font-extrabold tracking-tight text-white">
+              Md Wahidur Rahman
+            </h1>
 
-            <p class="mt-3 font-mono text-xs font-medium text-emerald-400 sm:text-sm md:text-base">
-              Computer Science &amp; Technology Graduate | Web &amp; Software Developer | Problem Solver
-            </p>
+            <p class="mt-3 font-mono text-xs font-medium text-emerald-400 sm:text-sm md:text-base">
+              Computer Science &amp; Technology Graduate | Web &amp; Software Developer | Problem Solver
+            </p>
 
-            <p class="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base lg:mx-0">
-              Recent B.Sc. graduate (2025) in Computer Science &amp; Technology from <span class="font-semibold text-white">Varendra University, Rajshahi</span> (CGPA 2.78/4.00), with a strong Science foundation (GPA 5.00 in both HSC 2020 and SSC 2018). Skilled in <span class="font-mono text-xs text-sky-300 sm:text-sm">C, C++, Python, PHP, HTML5, CSS3</span> and databases (<span class="font-mono text-xs text-sky-300 sm:text-sm">MySQL, Oracle</span>), paired with hands-on sales and executive experience, adaptability, and proactive problem-solving.
-            </p>
+            <p class="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base lg:mx-0">
+              Recent B.Sc. graduate (2025) in Computer Science &amp; Technology from <span class="font-semibold text-white">Varendra University, Rajshahi</span> (CGPA 2.78/4.00), with a strong Science foundation (GPA 5.00 in both HSC 2020 and SSC 2018). Skilled in <span class="font-mono text-xs text-sky-300 sm:text-sm">C, C++, Python, PHP, HTML5, CSS3</span> and databases (<span class="font-mono text-xs text-sky-300 sm:text-sm">MySQL, Oracle</span>), paired with hands-on sales and executive experience, adaptability, and proactive problem-solving.
+            </p>
 
-            <!-- Quick CTA Buttons -->
-            <div class="mt-7 flex flex-wrap items-center justify-center gap-3 sm:gap-4 lg:justify-start">
-              <a href="#projects" class="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 sm:px-6 sm:py-3.5 sm:text-sm">
-                <span>View Projects</span>
-                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" />
-                </svg>
-              </a>
+            <!-- Quick CTA Buttons -->
+            <div class="mt-7 flex flex-wrap items-center justify-center gap-3 sm:gap-4 lg:justify-start">
+              <a href="#projects" class="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-xs font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 sm:px-6 sm:py-3.5 sm:text-sm">
+                <span>View Projects</span>
+                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" />
+                </svg>
+              </a>
 
-              <button type="button" data-scroll-target="#contact" class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-700 bg-[#0b1120] px-5 py-3 text-xs font-semibold text-white transition hover:border-sky-400/50 hover:bg-slate-800/80 sm:px-6 sm:py-3.5 sm:text-sm">
-                <span>Contact Me</span>
-              </button>
-            </div>
+              <button type="button" data-scroll-target="#contact" class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-700 bg-[#0b1120] px-5 py-3 text-xs font-semibold text-white transition hover:border-sky-400/50 hover:bg-slate-800/80 sm:px-6 sm:py-3.5 sm:text-sm">
+                <span>Contact Me</span>
+              </button>
+            </div>
 
-            <!-- Hero Social Icon Chips -->
-            <div class="mt-8 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-              <span class="mr-1 font-mono text-xs uppercase tracking-wider text-slate-500">Profiles:</span>
+            <!-- Hero Social Icon Chips -->
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+              <span class="mr-1 font-mono text-xs uppercase tracking-wider text-slate-500">Profiles:</span>
 
-              <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-emerald-400/40 hover:text-white">
-                <svg class="h-4 w-4 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
-                </svg>
-                <span>GitHub</span>
-              </a>
+              <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-emerald-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
 
-              <a href="https://www.linkedin.com/in/md-wahidur-rahman-nihal-866a992b8" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-sky-400/40 hover:text-white">
-                <svg class="h-4 w-4 shrink-0 text-sky-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-                </svg>
-                <span>LinkedIn</span>
-              </a>
+              <a href="https://www.linkedin.com/in/md-wahidur-rahman-nihal-866a992b8" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-sky-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-sky-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
 
               <a href="https://x.com/WahidurRah22181" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-slate-600 hover:text-white">
-                <svg class="h-3.5 w-3.5 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                </svg>
-                <span>X</span>
-              </a>
-
-              <a href="https://www.instagram.com/wr_nihal?hvrq=ZGd3NXh0a3o3cHVk" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-pink-400/40 hover:text-white">
-                <svg class="h-4 w-4 shrink-0 text-pink-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm4.25 3.75A4.75 4.75 0 1 1 7.25 12 4.75 4.75 0 0 1 12 7.25Zm0 1.5A3.25 3.25 0 1 0 15.25 12 3.25 3.25 0 0 0 12 8.75Zm5.38-2.63a1.12 1.12 0 1 1-1.12 1.12 1.12 1.12 0 0 1 1.12-1.12Z"/>
-                </svg>
-                <span>Instagram</span>
-              </a>
-
-
-              <a href="https://www.facebook.com/share/1CR9YV2hFK/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-blue-400/40 hover:text-white">
-                <svg class="h-4 w-4 shrink-0 text-blue-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-                </svg>
-                <span>Facebook</span>
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. About & Career Objective Section -->
-    <section id="about" class="reveal py-16 sm:py-20 lg:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 sm:mb-12">
-          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">01 // Career Objective &amp; Summary</p>
-          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
-            About Me
-          </h2>
-        </div>
-
-        <div class="grid gap-6 sm:gap-8 lg:grid-cols-12">
-          <div class="glass-card rounded-2xl p-5 sm:p-8 lg:col-span-7">
-            <h3 class="text-lg font-bold text-white sm:text-xl">
-              Combining Computer Science Foundations with Executive Execution
-            </h3>
-            <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
-              My career objective is to build a career in the technology field, using my computer science foundation in <strong class="font-semibold text-white">programming, web development, and databases</strong>, together with my <strong class="font-semibold text-emerald-400">sales and executive experience</strong>, adaptability, and problem-solving skills, to contribute effectively to an organization while continuously learning and growing.
-            </p>
-            <p class="mt-4 text-sm leading-relaxed text-slate-400 sm:text-base">
-              Recent B.Sc. graduate (2025) with a Science background at secondary and higher-secondary levels (GPA 5.00 in both). Skilled in C, C++, Python, PHP, HTML5, CSS3 and databases (MySQL, Oracle), complemented by hands-on experience in sales and executive roles. Built a resume builder website and basic games, and worked on a Fire Fighter Robot as a Robotics Club member at Varendra University.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-2 gap-3.5 sm:gap-4 lg:col-span-5">
-            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
-              <span class="font-mono text-[11px] uppercase text-slate-400">B.Sc. CSE</span>
-              <div class="mt-4">
-                <p class="text-2xl font-extrabold text-emerald-400 sm:text-3xl">2025</p>
-                <p class="mt-1 text-xs text-slate-300">Varendra University &bull; CGPA 2.78</p>
-              </div>
-            </div>
-
-            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
-              <span class="font-mono text-[11px] uppercase text-slate-400">SSC &amp; HSC (Science)</span>
-              <div class="mt-4">
-                <p class="text-2xl font-extrabold text-sky-400 sm:text-3xl">5.00</p>
-                <p class="mt-1 text-xs text-slate-300">GPA in Both Board Exams</p>
-              </div>
-            </div>
-
-            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
-              <span class="font-mono text-[11px] uppercase text-slate-400">Certificates</span>
-              <div class="mt-4">
-                <p class="text-2xl font-extrabold text-white sm:text-3xl">2+</p>
-                <p class="mt-1 text-xs text-slate-300">UCICS 2025 &amp; Career Seminar</p>
-              </div>
-            </div>
-
-            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
-              <span class="font-mono text-[11px] uppercase text-slate-400">Languages</span>
-              <div class="mt-4">
-                <p class="text-lg font-extrabold text-white sm:text-xl">BN / EN</p>
-                <p class="mt-1 text-xs text-slate-300">Fluent Bengali &amp; Good English</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- 4. Education Timeline & Additional Info Section -->
-    <section id="education" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 sm:mb-12">
-          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">02 // Academic Background</p>
-          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
-            Education Timeline
-          </h2>
-        </div>
-
-        <div class="relative space-y-5 border-l border-slate-800 pl-5 sm:space-y-6 sm:pl-8">
-          <!-- B.Sc. -->
-          <div class="relative">
-            <span class="absolute -left-[26px] sm:-left-[39px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-emerald-400 ring-4 ring-[#070b14]"></span>
-            <div class="glass-card rounded-2xl p-5 sm:p-6">
-              <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
-                <div class="min-w-0">
-                  <span class="font-mono text-xs font-semibold text-emerald-400">2025 &bull; B.SC. GRADUATE</span>
-                  <h3 class="mt-1 text-base font-bold text-white sm:text-xl">
-                    Bachelor of Science (B.Sc.) in Computer Science &amp; Technology
-                  </h3>
-                  <p class="mt-1 text-sm text-slate-400">Varendra University, Rajshahi</p>
-                </div>
-                <div class="inline-flex shrink-0 self-start rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 font-mono text-xs font-semibold text-emerald-300 sm:self-center">
-                  CGPA: 2.78/4.00
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- HSC -->
-          <div class="relative">
-            <span class="absolute -left-[26px] sm:-left-[39px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-sky-400 ring-4 ring-[#070b14]"></span>
-            <div class="glass-card rounded-2xl p-5 sm:p-6">
-              <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
-                <div class="min-w-0">
-                  <span class="font-mono text-xs font-semibold text-sky-400">2020 &bull; SCIENCE</span>
-                  <h3 class="mt-1 text-base font-bold text-white sm:text-xl">
-                    Higher Secondary Certificate (Science)
-                  </h3>
-                  <p class="mt-1 text-sm text-slate-400">Rajshahi Govt. Model School and College, Rajshahi</p>
-                </div>
-                <div class="inline-flex shrink-0 self-start rounded-xl border border-sky-400/30 bg-sky-400/10 px-3.5 py-2 font-mono text-xs font-semibold text-sky-300 sm:self-center">
-                  GPA: 5.00/5.00
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- SSC -->
-          <div class="relative">
-            <span class="absolute -left-[26px] sm:-left-[39px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-indigo-400 ring-4 ring-[#070b14]"></span>
-            <div class="glass-card rounded-2xl p-5 sm:p-6">
-              <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
-                <div class="min-w-0">
-                  <span class="font-mono text-xs font-semibold text-indigo-400">2018 &bull; SCIENCE</span>
-                  <h3 class="mt-1 text-base font-bold text-white sm:text-xl">
-                    Secondary School Certificate (Science)
-                  </h3>
-                  <p class="mt-1 text-sm text-slate-400">River View Collectorate School, Rajshahi</p>
-                </div>
-                <div class="inline-flex shrink-0 self-start rounded-xl border border-indigo-400/30 bg-indigo-400/10 px-3.5 py-2 font-mono text-xs font-semibold text-indigo-300 sm:self-center">
-                  GPA: 5.00/5.00
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Additional Profile Strip -->
-        <div class="glass-card mt-8 grid gap-4 rounded-2xl p-5 sm:grid-cols-3 sm:p-6">
-          <div class="min-w-0">
-            <p class="font-mono text-[11px] uppercase text-slate-400">Location</p>
-            <p class="mt-1 text-sm font-semibold text-white">Rajshahi, Bangladesh</p>
-          </div>
-          <div class="min-w-0">
-            <p class="font-mono text-[11px] uppercase text-slate-400">Languages</p>
-            <p class="mt-1 text-sm text-slate-200">Bengali: Fluent | English: Good command in speaking, writing &amp; listening</p>
-          </div>
-          <div class="min-w-0">
-            <p class="font-mono text-[11px] uppercase text-slate-400">Experience</p>
-            <p class="mt-1 text-sm text-slate-200">Computer Science &amp; Technology + Sales &amp; Executive Roles</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- 5. Skills Section -->
-    <section id="skills" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 sm:mb-12">
-          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">03 // Technical &amp; Analytical Capabilities</p>
-          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
-            Relevant Skills
-          </h2>
-        </div>
-
-        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <!-- Programming -->
-          <div class="glass-card rounded-2xl p-5 sm:p-6">
-            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-emerald-400">
-              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-white">Programming</h3>
-            <p class="mt-1 text-xs text-slate-400">Core programming languages</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">C</span>
-              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">C++</span>
-              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">Python</span>
-              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">PHP</span>
-            </div>
-          </div>
-
-          <!-- Web & Databases -->
-          <div class="glass-card rounded-2xl p-5 sm:p-6">
-            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-sky-400/30 bg-sky-400/10 text-sky-400">
-              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-white">Web &amp; Databases</h3>
-            <p class="mt-1 text-xs text-slate-400">Web stack &amp; relational DBMS</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-lg border border-sky-400/25 bg-sky-400/10 px-3 py-1.5 font-mono text-xs font-medium text-sky-300">HTML5</span>
-              <span class="rounded-lg border border-sky-400/25 bg-sky-400/10 px-3 py-1.5 font-mono text-xs font-medium text-sky-300">CSS3</span>
-              <span class="rounded-lg border border-indigo-400/25 bg-indigo-400/10 px-3 py-1.5 font-mono text-xs font-medium text-indigo-200">MySQL</span>
-              <span class="rounded-lg border border-indigo-400/25 bg-indigo-400/10 px-3 py-1.5 font-mono text-xs font-medium text-indigo-200">Oracle</span>
-            </div>
-          </div>
-
-          <!-- Analytical & Problem-Solving -->
-          <div class="glass-card rounded-2xl p-5 sm:p-6">
-            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-400/30 bg-indigo-400/10 text-indigo-300">
-              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-white">Analytical Skills</h3>
-            <p class="mt-1 text-xs text-slate-400">Thinking &amp; decision strengths</p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Critical Thinking</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Decision-Making</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Problem-Solving</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Planning &amp; Organization</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Creative &amp; Innovative Thinking</span>
-            </div>
-          </div>
-
-          <!-- Office & Soft Skills -->
-          <div class="glass-card rounded-2xl p-5 sm:p-6">
-            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-400/10 text-amber-300">
-              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
-              </svg>
-            </div>
-            <h3 class="text-lg font-bold text-white">Office &amp; Soft Skills</h3>
-            <p class="mt-1 text-xs text-slate-400">Computer literacy &amp; work ethic</p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg border border-amber-400/25 bg-amber-400/10 px-2.5 py-1 font-mono text-[11px] text-amber-200">MS Office Applications</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Time Management</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Emotional Intelligence</span>
-              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Honest, Sincere &amp; Punctual</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- 6. Projects & Activities Section -->
-    <section id="projects" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div class="min-w-0">
-            <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">04 // Academic Projects &amp; Activities</p>
-            <h2 class="section-title mt-2 font-bold tracking-tight text-white">
-              Projects &amp; Activities
-            </h2>
-          </div>
-
-          <!-- Category Filter Buttons -->
-          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Project Filter">
-            <button type="button" data-filter="all" class="filter-btn cursor-pointer rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-3.5 py-1.5 font-mono text-xs font-medium text-emerald-300 transition">
-              All
-            </button>
-            <button type="button" data-filter="web" class="filter-btn cursor-pointer rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-1.5 font-mono text-xs font-medium text-slate-400 transition hover:text-white">
-              Web
-            </button>
-            <button type="button" data-filter="programming" class="filter-btn cursor-pointer rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-1.5 font-mono text-xs font-medium text-slate-400 transition hover:text-white">
-              C &amp; C++
-            </button>
-            <button type="button" data-filter="robotics" class="filter-btn cursor-pointer rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-1.5 font-mono text-xs font-medium text-slate-400 transition hover:text-white">
-              Robotics
-            </button>
-          </div>
-        </div>
-
-        <div class="grid gap-6 md:grid-cols-3">
-          <!-- 1. Resume Builder Website -->
-          <article data-category="web" class="project-card glass-card flex flex-col justify-between rounded-2xl p-5 sm:p-6">
-            <div>
-              <div class="flex items-center justify-between gap-2">
-                <span class="rounded-lg border border-sky-400/30 bg-sky-400/10 px-2.5 py-1 font-mono text-[11px] font-medium text-sky-300">
-                  Personal Project
-                </span>
-                <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="text-slate-400 transition hover:text-white">
-                  <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                  </svg>
-                </a>
-              </div>
-
-              <h3 class="mt-5 text-lg font-bold text-white sm:text-xl">
-                Resume Builder Website
-              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-400">
-                Designed and developed a web-based resume builder to help users create professional resumes, applying web development and programming skills.
-              </p>
-            </div>
-
-            <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-800 pt-4">
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">HTML5</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">CSS3</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">PHP</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Web Dev</span>
-            </div>
-          </article>
-
-          <!-- 2. Basic Games in C & C++ -->
-          <article data-category="programming" class="project-card glass-card flex flex-col justify-between rounded-2xl p-5 sm:p-6">
-            <div>
-              <div class="flex items-center justify-between gap-2">
-                <span class="rounded-lg border border-indigo-400/30 bg-indigo-400/10 px-2.5 py-1 font-mono text-[11px] font-medium text-indigo-300">
-                  Personal Project
-                </span>
-                <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="text-slate-400 transition hover:text-white">
-                  <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                  </svg>
-                </a>
-              </div>
-
-              <h3 class="mt-5 text-lg font-bold text-white sm:text-xl">
-                Basic Games in C &amp; C++
-              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-400">
-                Developed simple interactive games in C and C++ to strengthen core programming, logic-building and problem-solving skills.
-              </p>
-            </div>
-
-            <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-800 pt-4">
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">C</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">C++</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Logic Building</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Problem-Solving</span>
-            </div>
-          </article>
-
-          <!-- 3. Robotics Club Member | Fire Fighter Robot -->
-          <article data-category="robotics" class="project-card glass-card flex flex-col justify-between rounded-2xl p-5 sm:p-6">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 font-mono text-[11px] font-medium text-emerald-300">
-                  Robotics Club Member
-                </span>
-                <span class="font-mono text-[11px] text-slate-400">Varendra University</span>
-              </div>
-
-              <h3 class="mt-5 text-lg font-bold text-white sm:text-xl">
-                Fire Fighter Robot
-              </h3>
-              <p class="mt-3 text-sm leading-relaxed text-slate-400">
-                Member of the Robotics Club and contributed to the Fire Fighter Robot innovation project, applying programming, engineering and collaborative problem-solving.
-              </p>
-            </div>
-
-            <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-800 pt-4">
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Robotics</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Programming</span>
-              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Collaboration</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Achievements & Certifications Section -->
-    <section id="achievements" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 sm:mb-12">
-          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-400">05 // Conferences &amp; Seminars</p>
-          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
-            Achievements &amp; Certifications
-          </h2>
-        </div>
-
-        <div class="grid gap-6 md:grid-cols-2">
-          <!-- Certificate 1: UCICS 2025 -->
-          <div class="glass-card relative flex flex-col justify-between rounded-2xl p-5 sm:p-8">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="inline-flex items-center gap-1.5 rounded-lg border border-sky-400/30 bg-sky-400/10 px-3 py-1 font-mono text-xs font-semibold text-sky-300">
-                  <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
-                  </svg>
-                  <span>Certificate of Participation</span>
-                </span>
-                <span class="font-mono text-xs text-slate-400">26–27 February 2025</span>
-              </div>
-
-              <h3 class="mt-5 text-lg font-bold leading-snug text-white sm:text-xl">
-                Undergraduate Conference on Intelligent Computing and Systems (UCICS 2025)
-              </h3>
-              <p class="mt-2 text-xs font-medium text-emerald-400">
-                Organized by Department of Computer Science and Engineering, Varendra University, Rajshahi, Bangladesh
-              </p>
-              <p class="mt-3 text-sm leading-relaxed text-slate-300">
-                Presented in recognition of active participation in UCICS 2025, enriching discussions, fostering knowledge exchange, and contributing to the conference.
-              </p>
-            </div>
-
-            <div class="mt-6 border-t border-slate-800/90 pt-4">
-              <p class="font-mono text-[11px] text-slate-400">
-                <span class="text-slate-500">Signatories:</span> Prof. Shamim Ahmad, PhD (Technical Committee Chair, UCICS-2025) &amp; Prof. Md. Khademul Islam Molla, PhD (Conference Chair, UCICS-2025)
-              </p>
-            </div>
-          </div>
-
-          <!-- Certificate 2: Career Development Seminar -->
-          <div class="glass-card relative flex flex-col justify-between rounded-2xl p-5 sm:p-8">
-            <div>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-xs font-semibold text-emerald-300">
-                  <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
-                  </svg>
-                  <span>Certificate of Participation</span>
-                </span>
-                <span class="font-mono text-xs text-slate-400">21 April 2025</span>
-              </div>
-
-              <h3 class="mt-5 text-lg font-bold leading-snug text-white sm:text-xl">
-                Career Development Seminar: &ldquo;Real-life Challenges and Opportunities of a University Graduate&rdquo;
-              </h3>
-              <p class="mt-2 text-xs font-medium text-sky-400">
-                Conducted by Hafizur Rahman Khan (Chairman of Runner Group) &bull; Organized by Varendra University Career Center
-              </p>
-              <p class="mt-3 text-sm leading-relaxed text-slate-300">
-                Participated in the special career development seminar covering real-life graduate challenges, industry opportunities, and career readiness.
-              </p>
-            </div>
-
-            <div class="mt-6 border-t border-slate-800/90 pt-4">
-              <p class="font-mono text-[11px] text-slate-400">
-                <span class="text-slate-500">Signatories:</span> Prof. Dr. A. H. M. Rahmatullah Imon (Director, Career Center) &amp; Prof. Dr. Md. Khademul Islam Molla (Vice Chancellor, Varendra University)
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+                <svg class="h-3.5 w-3.5 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                <span>X</span>
+              </a>
+              <a href="https://www.instagram.com/wr_nihal?hvrq=ZGd3NXh0a3o3cHVk" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-pink-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-pink-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm4.25 3.75A4.75 4.75 0 1 1 7.25 12 4.75 4.75 0 0 1 12 7.25Zm0 1.5A3.25 3.25 0 1 0 15.25 12 3.25 3.25 0 0 0 12 8.75Zm5.38-2.63a1.12 1.12 0 1 1-1.12 1.12 1.12 1.12 0 0 1 1.12-1.12Z"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://www.facebook.com/share/1CR9YV2hFK/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-blue-400/40 hover:text-white">
+                <svg class="h-4 w-4 shrink-0 text-blue-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                </svg>
+                <span>Facebook</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 3. About & Career Objective Section -->
+    <section id="about" class="reveal py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 sm:mb-12">
+          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">01 // Career Objective &amp; Summary</p>
+          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
+            About Me
+          </h2>
+        </div>
+        <div class="grid gap-6 sm:gap-8 lg:grid-cols-12">
+          <div class="glass-card rounded-2xl p-5 sm:p-8 lg:col-span-7">
+            <h3 class="text-lg font-bold text-white sm:text-xl">
+              Combining Computer Science Foundations with Executive Execution
+            </h3>
+            <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+              My career objective is to build a career in the technology field, using my computer science foundation in <strong class="font-semibold text-white">programming, web development, and databases</strong>, together with my <strong class="font-semibold text-emerald-400">sales and executive experience</strong>, adaptability, and problem-solving skills, to contribute effectively to an organization while continuously learning and growing.
+            </p>
+            <p class="mt-4 text-sm leading-relaxed text-slate-400 sm:text-base">
+              Recent B.Sc. graduate (2025) with a Science background at secondary and higher-secondary levels (GPA 5.00 in both). Skilled in C, C++, Python, PHP, HTML5, CSS3 and databases (MySQL, Oracle), complemented by hands-on experience in sales and executive roles. Built a resume builder website and basic games, and worked on a Fire Fighter Robot as a Robotics Club member at Varendra University.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-3.5 sm:gap-4 lg:col-span-5">
+            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
+              <span class="font-mono text-[11px] uppercase text-slate-400">B.Sc. CSE</span>
+              <div class="mt-4">
+                <p class="text-2xl font-extrabold text-emerald-400 sm:text-3xl">2025</p>
+                <p class="mt-1 text-xs text-slate-300">Varendra University &bull; CGPA 2.78</p>
+              </div>
+            </div>
+            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
+              <span class="font-mono text-[11px] uppercase text-slate-400">SSC &amp; HSC (Science)</span>
+              <div class="mt-4">
+                <p class="text-2xl font-extrabold text-sky-400 sm:text-3xl">5.00</p>
+                <p class="mt-1 text-xs text-slate-300">GPA in Both Board Exams</p>
+              </div>
+            </div>
+            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
+              <span class="font-mono text-[11px] uppercase text-slate-400">Certificates</span>
+              <div class="mt-4">
+                <p class="text-2xl font-extrabold text-white sm:text-3xl">2+</p>
+                <p class="mt-1 text-xs text-slate-300">UCICS 2025 &amp; Career Seminar</p>
+              </div>
+            </div>
+            <div class="glass-card flex flex-col justify-between rounded-2xl p-4 sm:p-5">
+              <span class="font-mono text-[11px] uppercase text-slate-400">Languages</span>
+              <div class="mt-4">
+                <p class="text-lg font-extrabold text-white sm:text-xl">BN / EN</p>
+                <p class="mt-1 text-xs text-slate-300">Fluent Bengali &amp; Good English</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. Education Timeline & Additional Info Section -->
+    <section id="education" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 sm:mb-12">
+          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">02 // Academic Background</p>
+          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
+            Education Timeline
+          </h2>
+        </div>
+        <div class="relative space-y-5 border-l border-slate-800 pl-5 sm:space-y-6 sm:pl-8">
+          <!-- B.Sc. -->
+          <div class="relative">
+            <span class="absolute -left-[26px] sm:-left-[39px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-emerald-400 ring-4 ring-[#070b14]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+                <div class="min-w-0">
+                  <span class="font-mono text-xs font-semibold text-emerald-400">2025 &bull; B.SC. GRADUATE</span>
+                  <h3 class="mt-1 text-base font-bold text-white sm:text-xl">
+                    Bachelor of Science (B.Sc.) in Computer Science &amp; Technology
+                  </h3>
+                  <p class="mt-1 text-sm text-slate-400">Varendra University, Rajshahi</p>
+                </div>
+                <div class="inline-flex shrink-0 self-start rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 font-mono text-xs font-semibold text-emerald-300 sm:self-center">
+                  CGPA: 2.78/4.00
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- HSC -->
+          <div class="relative">
+            <span class="absolute -left-[26px] sm:-left-[39px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-sky-400 ring-4 ring-[#070b14]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+                <div class="min-w-0">
+                  <span class="font-mono text-xs font-semibold text-sky-400">2020 &bull; SCIENCE</span>
+                  <h3 class="mt-1 text-base font-bold text-white sm:text-xl">
+                    Higher Secondary Certificate (Science)
+                  </h3>
+                  <p class="mt-1 text-sm text-slate-400">Rajshahi Govt. Model School and College, Rajshahi</p>
+                </div>
+                <div class="inline-flex shrink-0 self-start rounded-xl border border-sky-400/30 bg-sky-400/10 px-3.5 py-2 font-mono text-xs font-semibold text-sky-300 sm:self-center">
+                  GPA: 5.00/5.00
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- SSC -->
+          <div class="relative">
+            <span class="absolute -left-[26px] sm:-left-[39px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-indigo-400 ring-4 ring-[#070b14]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+                <div class="min-w-0">
+                  <span class="font-mono text-xs font-semibold text-indigo-400">2018 &bull; SCIENCE</span>
+                  <h3 class="mt-1 text-base font-bold text-white sm:text-xl">
+                    Secondary School Certificate (Science)
+                  </h3>
+                  <p class="mt-1 text-sm text-slate-400">River View Collectorate School, Rajshahi</p>
+                </div>
+                <div class="inline-flex shrink-0 self-start rounded-xl border border-indigo-400/30 bg-indigo-400/10 px-3.5 py-2 font-mono text-xs font-semibold text-indigo-300 sm:self-center">
+                  GPA: 5.00/5.00
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Additional Profile Strip -->
+        <div class="glass-card mt-8 grid gap-4 rounded-2xl p-5 sm:grid-cols-3 sm:p-6">
+          <div class="min-w-0">
+            <p class="font-mono text-[11px] uppercase text-slate-400">Location</p>
+            <p class="mt-1 text-sm font-semibold text-white">Rajshahi, Bangladesh</p>
+          </div>
+          <div class="min-w-0">
+            <p class="font-mono text-[11px] uppercase text-slate-400">Languages</p>
+            <p class="mt-1 text-sm text-slate-200">Bengali: Fluent | English: Good command in speaking, writing &amp; listening</p>
+          </div>
+          <div class="min-w-0">
+            <p class="font-mono text-[11px] uppercase text-slate-400">Experience</p>
+            <p class="mt-1 text-sm text-slate-200">Computer Science &amp; Technology + Sales &amp; Executive Roles</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 5. Skills Section -->
+    <section id="skills" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 sm:mb-12">
+          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">03 // Technical &amp; Analytical Capabilities</p>
+          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
+            Relevant Skills
+          </h2>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Programming -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-emerald-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white">Programming</h3>
+            <p class="mt-1 text-xs text-slate-400">Core programming languages</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">C</span>
+              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">C++</span>
+              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">Python</span>
+              <span class="rounded-lg border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-300">PHP</span>
+            </div>
+          </div>
+          <!-- Web & Databases -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-sky-400/30 bg-sky-400/10 text-sky-400">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white">Web &amp; Databases</h3>
+            <p class="mt-1 text-xs text-slate-400">Web stack &amp; relational DBMS</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-lg border border-sky-400/25 bg-sky-400/10 px-3 py-1.5 font-mono text-xs font-medium text-sky-300">HTML5</span>
+              <span class="rounded-lg border border-sky-400/25 bg-sky-400/10 px-3 py-1.5 font-mono text-xs font-medium text-sky-300">CSS3</span>
+              <span class="rounded-lg border border-indigo-400/25 bg-indigo-400/10 px-3 py-1.5 font-mono text-xs font-medium text-indigo-200">MySQL</span>
+              <span class="rounded-lg border border-indigo-400/25 bg-indigo-400/10 px-3 py-1.5 font-mono text-xs font-medium text-indigo-200">Oracle</span>
+            </div>
+          </div>
+          <!-- Analytical & Problem-Solving -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-400/30 bg-indigo-400/10 text-indigo-300">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white">Analytical Skills</h3>
+            <p class="mt-1 text-xs text-slate-400">Thinking &amp; decision strengths</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Critical Thinking</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Decision-Making</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Problem-Solving</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Planning &amp; Organization</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Creative &amp; Innovative Thinking</span>
+            </div>
+          </div>
+          <!-- Office & Soft Skills -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-400/10 text-amber-300">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white">Office &amp; Soft Skills</h3>
+            <p class="mt-1 text-xs text-slate-400">Computer literacy &amp; work ethic</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded-lg border border-amber-400/25 bg-amber-400/10 px-2.5 py-1 font-mono text-[11px] text-amber-200">MS Office Applications</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Time Management</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Emotional Intelligence</span>
+              <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-[11px] text-slate-200">Honest, Sincere &amp; Punctual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 6. Projects & Activities Section -->
+    <section id="projects" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div class="min-w-0">
+            <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">04 // Academic Projects &amp; Activities</p>
+            <h2 class="section-title mt-2 font-bold tracking-tight text-white">
+              Projects &amp; Activities
+            </h2>
+          </div>
+          <!-- Category Filter Buttons -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Project Filter">
+            <button type="button" data-filter="all" class="filter-btn cursor-pointer rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-3.5 py-1.5 font-mono text-xs font-medium text-emerald-300 transition">
+              All
+            </button>
+            <button type="button" data-filter="web" class="filter-btn cursor-pointer rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-1.5 font-mono text-xs font-medium text-slate-400 transition hover:text-white">
+              Web
+            </button>
+            <button type="button" data-filter="programming" class="filter-btn cursor-pointer rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-1.5 font-mono text-xs font-medium text-slate-400 transition hover:text-white">
+              C &amp; C++
+            </button>
+            <button type="button" data-filter="robotics" class="filter-btn cursor-pointer rounded-xl border border-slate-800 bg-[#0b1120] px-3.5 py-1.5 font-mono text-xs font-medium text-slate-400 transition hover:text-white">
+              Robotics
+            </button>
+          </div>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <!-- 1. Resume Builder Website -->
+          <article data-category="web" class="project-card glass-card flex flex-col justify-between rounded-2xl p-5 sm:p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-sky-400/30 bg-sky-400/10 px-2.5 py-1 font-mono text-[11px] font-medium text-sky-300">
+                  Personal Project
+                </span>
+                <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="text-slate-400 transition hover:text-white">
+                  <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="mt-5 text-lg font-bold text-white sm:text-xl">
+                Resume Builder Website
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-400">
+                Designed and developed a web-based resume builder to help users create professional resumes, applying web development and programming skills.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-800 pt-4">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">HTML5</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">CSS3</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">PHP</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Web Dev</span>
+            </div>
+          </article>
+          <!-- 2. Basic Games in C & C++ -->
+          <article data-category="programming" class="project-card glass-card flex flex-col justify-between rounded-2xl p-5 sm:p-6">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-lg border border-indigo-400/30 bg-indigo-400/10 px-2.5 py-1 font-mono text-[11px] font-medium text-indigo-300">
+                  Personal Project
+                </span>
+                <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="text-slate-400 transition hover:text-white">
+                  <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="mt-5 text-lg font-bold text-white sm:text-xl">
+                Basic Games in C &amp; C++
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-400">
+                Developed simple interactive games in C and C++ to strengthen core programming, logic-building and problem-solving skills.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-800 pt-4">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">C</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">C++</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Logic Building</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Problem-Solving</span>
+            </div>
+          </article>
+          <!-- 3. Robotics Club Member | Fire Fighter Robot -->
+          <article data-category="robotics" class="project-card glass-card flex flex-col justify-between rounded-2xl p-5 sm:p-6">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 font-mono text-[11px] font-medium text-emerald-300">
+                  Robotics Club Member
+                </span>
+                <span class="font-mono text-[11px] text-slate-400">Varendra University</span>
+              </div>
+              <h3 class="mt-5 text-lg font-bold text-white sm:text-xl">
+                Fire Fighter Robot
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-400">
+                Member of the Robotics Club and contributed to the Fire Fighter Robot innovation project, applying programming, engineering and collaborative problem-solving.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-800 pt-4">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Robotics</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Programming</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 font-mono text-[11px] text-slate-300">Collaboration</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 7. Achievements & Certifications Section -->
+    <section id="achievements" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 sm:mb-12">
+          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-400">05 // Conferences &amp; Seminars</p>
+          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
+            Achievements &amp; Certifications
+          </h2>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2">
 
 
-    <!-- My Curriculum Vitae Section -->
+           <!-- Certificate 1: UCICS 2025 -->
+          <div class="glass-card relative flex flex-col justify-between rounded-2xl p-5 sm:p-8">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-lg border border-sky-400/30 bg-sky-400/10 px-3 py-1 font-mono text-xs font-semibold text-sky-300">
+                  <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                  </svg>
+                  <span>Certificate of Participation</span>
+                </span>
+                <span class="font-mono text-xs text-slate-400">26–27 February 2025</span>
+              </div>
+              <h3 class="mt-5 text-lg font-bold leading-snug text-white sm:text-xl">
+                Undergraduate Conference on Intelligent Computing and Systems (UCICS 2025)
+              </h3>
+              <p class="mt-2 text-xs font-medium text-emerald-400">
+                Organized by Department of Computer Science and Engineering, Varendra University, Rajshahi, Bangladesh
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-300">
+                Presented in recognition of active participation in UCICS 2025, enriching discussions, fostering knowledge exchange, and contributing to the conference.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-800/90 pt-4">
+              <p class="font-mono text-[11px] text-slate-400">
+                <span class="text-slate-500">Signatories:</span> Prof. Shamim Ahmad, PhD (Technical Committee Chair, UCICS-2025) &amp; Prof. Md. Khademul Islam Molla, PhD (Conference Chair, UCICS-2025)
+              </p>
+            </div>
+          </div>
+          <!-- Certificate 2: Career Development Seminar -->
+          <div class="glass-card relative flex flex-col justify-between rounded-2xl p-5 sm:p-8">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-xs font-semibold text-emerald-300">
+                  <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+                  </svg>
+                  <span>Certificate of Participation</span>
+                </span>
+                <span class="font-mono text-xs text-slate-400">21 April 2025</span>
+              </div>
+              <h3 class="mt-5 text-lg font-bold leading-snug text-white sm:text-xl">
+                Career Development Seminar: &ldquo;Real-life Challenges and Opportunities of a University Graduate&rdquo;
+              </h3>
+              <p class="mt-2 text-xs font-medium text-sky-400">
+                Conducted by Hafizur Rahman Khan (Chairman of Runner Group) &bull; Organized by Varendra University Career Center
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-300">
+                Participated in the special career development seminar covering real-life graduate challenges, industry opportunities, and career readiness.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-800/90 pt-4">
+              <p class="font-mono text-[11px] text-slate-400">
+                <span class="text-slate-500">Signatories:</span> Prof. Dr. A. H. M. Rahmatullah Imon (Director, Career Center) &amp; Prof. Dr. Md. Khademul Islam Molla (Vice Chancellor, Varendra University)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- My Curriculum Vitae Section -->
 <section id="cv" class="relative py-20 sm:py-24">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-    <div class="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-      <div>
-        <p class="font-mono text-xs uppercase tracking-[0.2em] text-emerald-400">
-          Curriculum Vitae
-        </p>
-        <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          My Curriculum Vitae
-        </h2>
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-emerald-400">
+          Curriculum Vitae
+        </p>
+        <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          My Curriculum Vitae
+        </h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-slate-400">
+        Complete academic background, technical skills, projects, and experience in PDF format.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+      <!-- Left PDF Preview Card -->
+      <div class="glass-card flex flex-col justify-between rounded-3xl p-6 sm:p-8 lg:col-span-7">
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-emerald-400/25 bg-emerald-400/10 text-emerald-300">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <h3 class="truncate font-display text-lg font-semibold text-white">
+                  Md_Wahidur_Rahman_CV.pdf
+                </h3>
+                <p class="font-mono text-xs text-slate-400">
+                  PDF Document • B.Sc. in Computer Science &amp; Technology
+                </p>
+              </div>
+            </div>
+            <span class="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
+              PDF Ready
+            </span>
+          </div>
+          <div class="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-slate-950/80">
+            <iframe
+              src="Md_Wahidur_Rahman_CV.pdf#view=FitH"
+              title="Md Wahidur Rahman Curriculum Vitae PDF"
+              class="h-80 w-full sm:h-96"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a
+            href="Md_Wahidur_Rahman_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300">
+            <span>View Full PDF</span>
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+          <a
+            href="Md_Wahidur_Rahman_CV.pdf"
+            download="Md_Wahidur_Rahman_CV.pdf"
+            class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-medium text-white transition hover:border-emerald-400/40 hover:bg-white/10">
+            <span>Download CV (PDF)</span>
+            <svg class="h-4 w-4 text-emerald-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+          </a>
+        </div>
       </div>
-      <p class="max-w-md text-sm leading-relaxed text-slate-400">
-        Complete academic background, technical skills, projects, and experience in PDF format.
-      </p>
-    </div>
 
-    <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
-      <!-- Left PDF Preview Card -->
-      <div class="glass-card flex flex-col justify-between rounded-3xl p-6 sm:p-8 lg:col-span-7">
-        <div>
-          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
-            <div class="flex items-center gap-3.5">
-              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-emerald-400/25 bg-emerald-400/10 text-emerald-300">
-                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
-                </svg>
-              </div>
-              <div class="min-w-0">
-                <h3 class="truncate font-display text-lg font-semibold text-white">
-                  Md_Wahidur_Rahman_CV.pdf
-                </h3>
-                <p class="font-mono text-xs text-slate-400">
-                  PDF Document • B.Sc. in Computer Science &amp; Technology
-                </p>
-              </div>
-            </div>
-            <span class="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
-              PDF Ready
-            </span>
-          </div>
-
-          <div class="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-slate-950/80">
-            <iframe
-              src="Md_Wahidur_Rahman_CV.pdf#view=FitH"
-              title="Md Wahidur Rahman Curriculum Vitae PDF"
-              class="h-80 w-full sm:h-96"
-              loading="lazy">
-            </iframe>
-          </div>
-        </div>
-
-        <div class="mt-6 flex flex-wrap items-center gap-3">
-          <a
-            href="Md_Wahidur_Rahman_CV.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-300">
-            <span>View Full PDF</span>
-            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-            </svg>
-          </a>
-
-          <a
-            href="Md_Wahidur_Rahman_CV.pdf"
-            download="Md_Wahidur_Rahman_CV.pdf"
-            class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-medium text-white transition hover:border-emerald-400/40 hover:bg-white/10">
-            <span>Download CV (PDF)</span>
-            <svg class="h-4 w-4 text-emerald-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-            </svg>
-          </a>
-        </div>
-      </div>
 
       <!-- Right CV Highlights Card -->
-      <div class="glass-card flex flex-col justify-between rounded-3xl p-6 sm:p-8 lg:col-span-5">
-        <div class="space-y-5">
-          <p class="font-mono text-xs uppercase tracking-[0.18em] text-emerald-400">
-            CV Snapshot
-          </p>
-          <h3 class="font-display text-xl font-semibold text-white">
-            Md Wahidur Rahman Nihal 
-          </h3>
-          <p class="text-sm leading-relaxed text-slate-300">
-            B.Sc. graduate (2025) in Computer Science &amp; Technology from Varendra University, Rajshahi, with experience across C, C++, Python, PHP, HTML5, CSS3, MySQL, Oracle, and robotics/web projects.
-          </p>
+      <div class="glass-card flex flex-col justify-between rounded-3xl p-6 sm:p-8 lg:col-span-5">
+        <div class="space-y-5">
+          <p class="font-mono text-xs uppercase tracking-[0.18em] text-emerald-400">
+            CV Snapshot
+          </p>
+          <h3 class="font-display text-xl font-semibold text-white">
+            Md Wahidur Rahman Nihal 
+          </h3>
+          <p class="text-sm leading-relaxed text-slate-300">
+            B.Sc. graduate (2025) in Computer Science &amp; Technology from Varendra University, Rajshahi, with experience across C, C++, Python, PHP, HTML5, CSS3, MySQL, Oracle, and robotics/web projects.
+          </p>
 
-          <div class="space-y-3 border-t border-white/10 pt-5 text-sm">
-            <div class="flex items-center justify-between gap-4">
-              <span class="text-slate-400">Degree</span>
-              <span class="text-right font-medium text-white">B.Sc. in CST (2025)</span>
-            </div>
-            <div class="flex items-center justify-between gap-4">
-              <span class="text-slate-400">University</span>
-              <span class="text-right font-medium text-white">Varendra University</span>
-            </div>
-            <div class="flex items-center justify-between gap-4">
-              <span class="text-slate-400">Location</span>
-              <span class="text-right font-medium text-white">Rajshahi, Bangladesh</span>
-            </div>
-            <div class="flex items-center justify-between gap-4">
-              <span class="text-slate-400">Format</span>
-              <span class="text-right font-mono text-xs text-emerald-300">PDF File</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="mt-6 rounded-2xl border border-emerald-400/20 bg-emerald-400/5 p-4 text-xs leading-relaxed text-slate-300">
-        Upload your CV PDF named <span class="font-mono text-emerald-300">Md_Wahidur_Rahman_CV.pdf</span> in the root of your GitHub repository alongside <span class="font-mono text-emerald-300">index.html</span>.
-        </div>
-      </div>
-    </div>
-  </div>
+          <div class="space-y-3 border-t border-white/10 pt-5 text-sm">
+            <div class="flex items-center justify-between gap-4">
+              <span class="text-slate-400">Degree</span>
+              <span class="text-right font-medium text-white">B.Sc. in CSE (2025)</span>
+            </div>
+            <div class="flex items-center justify-between gap-4">
+              <span class="text-slate-400">University</span>
+              <span class="text-right font-medium text-white">Varendra University</span>
+            </div>
+            <div class="flex items-center justify-between gap-4">
+              <span class="text-slate-400">Location</span>
+              <span class="text-right font-medium text-white">Rajshahi, Bangladesh</span>
+            </div>
+            <div class="flex items-center justify-between gap-4">
+              <span class="text-slate-400">Format</span>
+              <span class="text-right font-mono text-xs text-emerald-300">PDF File</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 
-
-    <!-- Certifications Section (Legal Certifications + Certifications of Interest) -->
+<!-- Certifications Section (Legal Certifications + Certifications of Interest) -->
 <section id="certifications" class="relative py-20 sm:py-24">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-    <div class="mb-12 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-      <div>
-        <p class="font-mono text-xs uppercase tracking-[0.2em] text-emerald-400">
-          Verified Credentials
-        </p>
-        <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          Certifications
-        </h2>
-      </div>
-      <p class="max-w-md text-sm leading-relaxed text-slate-400">
-        Academic degree credentials and participation certificates presented with high-clarity enhanced previews.
-      </p>
-    </div>
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div class="mb-12 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-emerald-400">
+          Verified Credentials
+        </p>
+        <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          Certifications
+        </h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-slate-400">
+        Academic degree credentials and participation certificates presented with high-clarity enhanced previews.
+      </p>
+    </div>
+    <div class="space-y-14">
 
-    <div class="space-y-14">
-      <!-- Sub-section 1: Legal certifications -->
-      <div>
-        <div class="mb-6 flex flex-col gap-2 border-b border-white/10 pb-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <span class="font-mono text-xs uppercase tracking-[0.16em] text-emerald-400">
-              Sub-section 01
-            </span>
-            <h3 class="mt-1 font-display text-2xl font-bold text-white">
-              Legal certifications
-            </h3>
-          </div>
-          <p class="text-xs text-slate-400 sm:text-sm">
-            Academic certificates with degree names &amp; enhanced scans
-          </p>
-        </div>
 
-        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <!-- Academic Certificate 1: B.Sc. -->
-          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
-            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
-              <img
-                src="cert-bsc-cst.jpg"
-                alt="B.Sc. in Computer Science and Technology Academic Certificate"
-                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
-            </div>
-            <div class="flex flex-1 flex-col justify-between p-6">
-              <div>
-                <p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
-                  B.Sc. Degree • 2025
-                </p>
-                <h4 class="mt-2 font-display text-lg font-semibold text-white">
-                  B.Sc. in Computer Science &amp; Technology
-                </h4>
-                <p class="mt-2 text-sm leading-relaxed text-slate-300">
-                  Varendra University, Rajshahi — CGPA 2.78/4.00.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-white/10">
-                <a
-                  href="cert-bsc-cst.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
-                  <span>Open Enhanced Image</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
+<!-- Sub-section 1: Legal certifications -->
+      <div>
+        <div class="mb-6 flex flex-col gap-2 border-b border-white/10 pb-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.16em] text-emerald-400">
+              Sub-section 01
+            </span>
+            <h3 class="mt-1 font-display text-2xl font-bold text-white">
+              Legal certifications
+            </h3>
+          </div>
+          <p class="text-xs text-slate-400 sm:text-sm">
+            Academic certificates with degree names &amp; enhanced scans
+          </p>
+        </div>
 
-          <!-- Academic Certificate 2: HSC -->
-          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
-            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
-              <img
-                src="cert-hsc-science.jpg"
-                alt="Higher Secondary Certificate HSC Science Academic Certificate"
-                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
-            </div>
-            <div class="flex flex-1 flex-col justify-between p-6">
-              <div>
-                <p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
-                  HSC Degree (Science) • 2020
-                </p>
-                <h4 class="mt-2 font-display text-lg font-semibold text-white">
-                  Higher Secondary Certificate (HSC)
-                </h4>
-                <p class="mt-2 text-sm leading-relaxed text-slate-300">
-                  Rajshahi Govt. Model School and College, Rajshahi — GPA 5.00/5.00.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-white/10">
-                <a
-                  href="cert-hsc-science.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
-                  <span>Open Enhanced Image</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 
-          <!-- Academic Certificate 3: SSC -->
-          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
-            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
-              <img
-                src="cert-ssc-science.jpg"
-                alt="Secondary School Certificate SSC Science Academic Certificate"
-                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
-            </div>
-            <div class="flex flex-1 flex-col justify-between p-6">
-              <div>
-                <p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
-                  SSC Degree (Science) • 2018
-                </p>
-                <h4 class="mt-2 font-display text-lg font-semibold text-white">
-                  Secondary School Certificate (SSC)
-                </h4>
-                <p class="mt-2 text-sm leading-relaxed text-slate-300">
-                  River View Collectorate School, Rajshahi — GPA 5.00/5.00.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-white/10">
-                <a
-                  href="cert-ssc-science.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
-                  <span>Open Enhanced Image</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
 
-      <!-- Sub-section 2: Certifications of Interest -->
-      <div>
-        <div class="mb-6 flex flex-col gap-2 border-b border-white/10 pb-4 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <span class="font-mono text-xs uppercase tracking-[0.16em] text-emerald-400">
-              Sub-section 02
-            </span>
-            <h3 class="mt-1 font-display text-2xl font-bold text-white">
-              Certifications of Interest
-            </h3>
-          </div>
-          <p class="text-xs text-slate-400 sm:text-sm">
-            Conferences, seminars &amp; achievement certificates with enhanced scans
-          </p>
-        </div>
+<!-- Academic Certificate 1: B.Sc. -->
+          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
+              <img
+                src="cert-bsc-cst.jpg"
+                alt="B.Sc. in Computer Science and Technology Academic Certificate"
+                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
 
-        <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-          <!-- Achievement Certificate 1: UCICS 2025 -->
-          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
-            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
-              <img
-                src="cert-ucics-2025.jpg"
-                alt="Certificate of Participation UCICS 2025 Varendra University"
-                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
-            </div>
-            <div class="flex flex-1 flex-col justify-between p-6">
-              <div>
-                <p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
-                  26–27 February 2025 • Dept. of CSE, Varendra University
-                </p>
-                <h4 class="mt-2 font-display text-lg font-semibold text-white">
-                  Undergraduate Conference on Intelligent Computing and Systems (UCICS 2025)
-                </h4>
-                <p class="mt-2 text-sm leading-relaxed text-slate-300">
-                  Certificate of Participation for active engagement in UCICS 2025 held at Varendra University, Rajshahi.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-white/10">
-                <a
-                  href="cert-ucics-2025.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
-                  <span>Open Enhanced Image</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
+<p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
+                  B.Sc. Degree • 2025
+                </p>
+                <h4 class="mt-2 font-display text-lg font-semibold text-white">
+                  B.Sc. in Computer Science &amp; Technology
+                </h4>
 
-          <!-- Achievement Certificate 2: Career Development Seminar -->
-          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
-            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
-              <img
-                src="cert-career-seminar-2025.jpg"
-                alt="Certificate of Participation Career Development Seminar April 21 2025"
-                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
-                loading="lazy"
-              />
-            </div>
-            <div class="flex flex-1 flex-col justify-between p-6">
-              <div>
-                <p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
-                  21 April 2025 • Varendra University Career Center
-                </p>
-                <h4 class="mt-2 font-display text-lg font-semibold text-white">
-                  Seminar on "Real-life Challenges and Opportunities of a University Graduate"
-                </h4>
-                <p class="mt-2 text-sm leading-relaxed text-slate-300">
-                  Certificate of Participation conducted by Hafizur Rahman Khan (Chairman, Runner Group) and organized by Varendra University Career Center.
-                </p>
-              </div>
-              <div class="mt-5 pt-3 border-t border-white/10">
-                <a
-                  href="cert-career-seminar-2025.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
-                  <span>Open Enhanced Image</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </div>
+
+                <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                  Certificate of Participation for active engagement in UCICS 2025 held at Varendra University, Rajshahi.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-white/10">
+                <a
+                  href="cert-ucics-2025.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
+                  <span>Open Enhanced Image</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Achievement Certificate 2: Career Development Seminar -->
+          <article class="glass-card group flex flex-col overflow-hidden rounded-3xl">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-white/10 bg-slate-950/90 p-3">
+              <img
+                src="cert-career-seminar-2025.jpg"
+                alt="Certificate of Participation Career Development Seminar April 21 2025"
+                class="h-full w-full rounded-2xl object-contain contrast-110 saturate-105 brightness-105 transition duration-300 group-hover:scale-[1.02]"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <p class="font-mono text-xs uppercase tracking-wider text-emerald-400">
+                  21 April 2025 • Varendra University Career Center
+                </p>
+                <h4 class="mt-2 font-display text-lg font-semibold text-white">
+                  Seminar on "Real-life Challenges and Opportunities of a University Graduate"
+                </h4>
+                <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                  Certificate of Participation conducted by Hafizur Rahman Khan (Chairman, Runner Group) and organized by Varendra University Career Center.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-white/10">
+                <a
+                  href="cert-career-seminar-2025.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 transition hover:text-emerald-200">
+                  <span>Open Enhanced Image</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 
-               items-center gap-2">
-          <button
-            id="lightbox-prev"
-            type="button"
-            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
-            ← Prev
-          </button>
-          <button
-            id="lightbox-next"
-            type="button"
-            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
-            Next →
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
 
-  <!-- Gallery Album Script (250 Photos Management) -->
-  <script>
-    (function () {
-      const TOTAL_PHOTOS = 250;
-      const PHOTOS_PER_PAGE = 12;
-
-      // Custom captions & categories for specific photos (you can add more here anytime)
-      const customMeta = {
-        1: { category: "campus", title: "Varendra University Campus", caption: "Memorable milestone day at Varendra University, Rajshahi." },
-        2: { category: "events", title: "UCICS 2025 Conference", caption: "Active participation in the Undergraduate Conference on Intelligent Computing and Systems." },
-        3: { category: "events", title: "Career Development Seminar", caption: "Insights on real-life graduate opportunities at Varendra University Career Center." },
-        4: { category: "campus", title: "CSE Department Memories", caption: "Moments with classmates and faculty from the Department of Computer Science & Engineering." },
-        5: { category: "personal", title: "Rajshahi Evening Walk", caption: "A peaceful evening moment capturing everyday inspiration." }
-      };
-
-      const categoryCycle = ["campus", "events", "personal"];
-      const categoryLabels = {
-        campus: "Campus",
-        events: "Events & Tech",
-        personal: "Personal"
-      };
-
-      // Build all 250 photo objects automatically
-      const allPhotos = Array.from({ length: TOTAL_PHOTOS }, (_, idx) => {
-        const num = idx + 1;
-        const padded = String(num).padStart(3, "0");
-        const meta = customMeta[num];
-        const fallbackCat = categoryCycle[idx % categoryCycle.length];
-
-        return {
-          id: num,
-          paddedId: padded,
-          src: `gallery/photo-${padded}.jpg`,
-          category: meta ? meta.category : fallbackCat,
-          title: meta ? meta.title : `Memorable Moment #${padded}`,
-          caption: meta ? meta.caption : `Captured snapshot #${padded} from my personal & academic journey.`
-        };
-      });
-
-      let currentFilter = "all";
-      let currentPage = 1;
-      let activeLightboxIndex = 0;
-
-      const gridEl = document.getElementById("gallery-grid");
-      const counterEl = document.getElementById("gallery-counter");
-      const prevBtn = document.getElementById("gallery-prev-btn");
-      const nextBtn = document.getElementById("gallery-next-btn");
-      const pageNumbersEl = document.getElementById("gallery-page-numbers");
-      const filterBtns = document.querySelectorAll(".gallery-filter-btn");
-
-      const lightbox = document.getElementById("gallery-lightbox");
-      const lightboxImg = document.getElementById("lightbox-img");
-      const lightboxBadge = document.getElementById("lightbox-badge");
-      const lightboxTitle = document.getElementById("lightbox-title");
-      const lightboxCaption = document.getElementById("lightbox-caption");
-
-      function getFilteredPhotos() {
-        if (currentFilter === "all") return allPhotos;
-        return allPhotos.filter((item) => item.category === currentFilter);
-      }
-
-      function renderGallery() {
-        const filtered = getFilteredPhotos();
-        const totalItems = filtered.length;
-        const totalPages = Math.max(1, Math.ceil(totalItems / PHOTOS_PER_PAGE));
-
-        if (currentPage > totalPages) currentPage = totalPages;
-
-        const startIdx = (currentPage - 1) * PHOTOS_PER_PAGE;
-        const endIdx = Math.min(startIdx + PHOTOS_PER_PAGE, totalItems);
-        const pageItems = filtered.slice(startIdx, endIdx);
-
-        counterEl.textContent = `Showing ${totalItems === 0 ? 0 : startIdx + 1}–${endIdx} of ${totalItems} photos`;
-
-        gridEl.innerHTML = pageItems
-          .map(
-            (photo, idxOnPage) => `
-            <figure
- border-white/10 bg-white/5 text-slate-300 hover:border-emerald-400/40 hover:text-white";
-            return `<button type="button" data-page="${p}" class="gallery-page-btn h-8 min-w-[2rem] rounded-lg px-2 font-mono text-xs transition ${activeClass}">${p}</button>`;
-          })
-          .join("");
-
-        pageNumbersEl.querySelectorAll(".gallery-page-btn").forEach((btn) => {
-          btn.addEventListener("click", () => {
-            currentPage = Number(btn.getAttribute("data-page"));
-            renderGallery();
-            document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
-          });
-        });
-      }
-
-      function openLightbox(filteredIdx) {
-        const filtered = getFilteredPhotos();
-        if (!filtered.length) return;
-        activeLightboxIndex = (filteredIdx + filtered.length) % filtered.length;
-        const photo = filtered[activeLightboxIndex];
-
-        lightboxImg.src = photo.src;
-        lightboxImg.alt = photo.title;
-        lightboxBadge.textContent = `Photo #${photo.paddedId} • ${categoryLabels[photo.category]}`;
-        lightboxTitle.textContent = photo.title;
-        lightboxCaption.textContent = photo.caption;
-
-        lightbox.classList.remove("hidden");
-        lightbox.classList.add("flex");
-        lightbox.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
-      }
-
-      function closeLightbox() {
-        lightbox.classList.add("hidden");
-        lightbox.classList.remove("flex");
-        lightbox.setAttribute("aria-hidden", "true");
-        document.body.style.overflow = "";
-      }
-
-      filterBtns.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          currentFilter = btn.getAttribute("data-filter");
-          currentPage = 1;
-
-          filterBtns.forEach((b) => {
-            b.className =
-              "gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white";
-          });
-          btn.className =
-            "gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition";
-<!-- Gallery Section (250-Photo Album with photo_01 Series & Exact Captions) -->
+    <!-- Gallery Section (250-Photo Album: photo_01 to photo_250 with Exact Captions) -->
 <section id="gallery" class="relative overflow-hidden py-20 sm:py-24">
-  <style>
-    @keyframes gallerySparkleDrift {
-      0%, 100% {
-        transform: translate3d(0, 0, 0) scale(1);
-        opacity: 0.35;
-      }
-      50% {
-        transform: translate3d(6px, -12px, 0) scale(1.25);
-        opacity: 0.85;
-      }
-    }
+  <style>
+    @keyframes gallerySparkleDrift {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.35;
+      }
+      50% {
+        transform: translate3d(6px, -12px, 0) scale(1.25);
+        opacity: 0.85;
+      }
+    }
 
-    @keyframes galleryBadgePulse {
-      0%, 100% {
-        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.25);
-      }
-      50% {
-        box-shadow: 0 0 0 8px rgba(52, 211, 153, 0);
-      }
-    }
+    @keyframes galleryBadgePulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.25);
+      }
+      50% {
+        box-shadow: 0 0 0 8px rgba(52, 211, 153, 0);
+      }
+    }
 
-    .gallery-sparkle {
-      animation: gallerySparkleDrift 4.8s ease-in-out infinite;
-    }
+    .gallery-sparkle {
+      animation: gallerySparkleDrift 4.8s ease-in-out infinite;
+    }
 
-    .gallery-pin-dot {
-      animation: galleryBadgePulse 2.8s ease-in-out infinite;
-    }
+    .gallery-pin-dot {
+      animation: galleryBadgePulse 2.8s ease-in-out infinite;
+    }
 
-    @media (prefers-reduced-motion: reduce) {
-      .gallery-sparkle,
-      .gallery-pin-dot {
-        animation: none !important;
-      }
-    }
-  </style>
+    @media (prefers-reduced-motion: reduce) {
+      .gallery-sparkle,
+      .gallery-pin-dot {
+        animation: none !important;
+      }
+    }
+  </style>
 
-  <!-- Subtle Ambient Decorative Sparkles -->
-  <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
-    <div class="gallery-sparkle absolute left-[8%] top-16 h-2.5 w-2.5 rounded-full bg-emerald-300/60 blur-[0.5px]"></div>
-    <div class="gallery-sparkle absolute right-[12%] top-28 h-2 w-2 rounded-full bg-teal-300/60" style="animation-delay: 1.2s;"></div>
-    <div class="gallery-sparkle absolute left-[22%] bottom-20 h-2 w-2 rounded-full bg-emerald-400/50" style="animation-delay: 2.1s;"></div>
-    <div class="gallery-sparkle absolute right-[18%] bottom-16 h-3 w-3 rounded-full bg-emerald-200/40" style="animation-delay: 0.7s;"></div>
-  </div>
+  <!-- Subtle Ambient Decorative Sparkles -->
+  <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div class="gallery-sparkle absolute left-[8%] top-16 h-2.5 w-2.5 rounded-full bg-emerald-300/60 blur-[0.5px]"></div>
+    <div class="gallery-sparkle absolute right-[12%] top-28 h-2 w-2 rounded-full bg-teal-300/60" style="animation-delay: 1.2s;"></div>
+    <div class="gallery-sparkle absolute left-[22%] bottom-20 h-2 w-2 rounded-full bg-emerald-400/50" style="animation-delay: 2.1s;"></div>
+    <div class="gallery-sparkle absolute right-[18%] bottom-16 h-3 w-3 rounded-full bg-emerald-200/40" style="animation-delay: 0.7s;"></div>
+  </div>
 
-  <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-    <!-- Section Header -->
-    <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-      <div>
-        <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
-          <span class="gallery-pin-dot h-2 w-2 rounded-full bg-emerald-400"></span>
-          <span>Photo Archive • photo_01 Series</span>
-        </div>
-        <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          Gallery
-        </h2>
-      </div>
-      <p class="max-w-md text-sm leading-relaxed text-slate-400">
-        Curated photo album with exact captions for every photograph across campus, events, and personal moments.
-      </p>
-    </div>
+  <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
+          <span class="gallery-pin-dot h-2 w-2 rounded-full bg-emerald-400"></span>
+          <span>Photo Archive • photo_01 to photo_250</span>
+        </div>
+        <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          Gallery
+        </h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-slate-400">
+        Complete sequential photo album from photo_01 to photo_250 with fixed captions and category filters.
+      </p>
+    </div>
 
-    <!-- Filter Tabs & Photo Counter Bar -->
-    <div class="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-slate-900/60 p-3 backdrop-blur-md">
-      <div id="gallery-filters" class="flex flex-wrap items-center gap-2">
-        <button type="button" data-filter="all" class="gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition">
-          All Photos
-        </button>
-        <button type="button" data-filter="campus" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
-          Campus
-        </button>
-        <button type="button" data-filter="events" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
-          Events &amp; Tech
-        </button>
-        <button type="button" data-filter="personal" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
-          Personal
-        </button>
-      </div>
+    <!-- Filter Tabs & Photo Counter Bar -->
+    <div class="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-slate-900/60 p-3 backdrop-blur-md">
+      <div id="gallery-filters" class="flex flex-wrap items-center gap-2">
+        <button type="button" data-filter="all" class="gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition">
+          All Photos
+        </button>
+        <button type="button" data-filter="campus" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Campus
+        </button>
+        <button type="button" data-filter="events" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Events &amp; Tech
+        </button>
+        <button type="button" data-filter="personal" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Personal
+        </button>
+      </div>
 
-      <div id="gallery-counter" class="px-2 font-mono text-xs text-emerald-300">
-        Showing 1–12 of 250 photos
-      </div>
-    </div>
+      <div id="gallery-counter" class="px-2 font-mono text-xs text-emerald-300">
+        Showing 1–12 of 250 photos
+      </div>
+    </div>
 
-    <!-- Dynamic Photo Grid -->
-    <div id="gallery-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-      <!-- Cards are injected automatically by JavaScript -->
-    </div>
+    <!-- Dynamic Photo Grid -->
+    <div id="gallery-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+      <!-- Cards are injected automatically by JavaScript -->
+    </div>
 
-    <!-- Pagination Controls -->
-    <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
-      <button
-        id="gallery-prev-btn"
-        type="button"
-        class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white transition hover:border-emerald-400/40 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40">
-        <span>← Previous</span>
-      </button>
+    <!-- Pagination Controls -->
+    <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+      <button
+        id="gallery-prev-btn"
+        type="button"
+        class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white transition hover:border-emerald-400/40 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40">
+        <span>← Previous</span>
+      </button>
 
-      <div id="gallery-page-numbers" class="flex flex-wrap items-center justify-center gap-1.5">
-        <!-- Page numbers injected automatically -->
-      </div>
+      <div id="gallery-page-numbers" class="flex flex-wrap items-center justify-center gap-1.5">
+        <!-- Page numbers injected automatically -->
+      </div>
 
-      <button
-        id="gallery-next-btn"
-        type="button"
-        class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white transition hover:border-emerald-400/40 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40">
-        <span>Next →</span>
-      </button>
-    </div>
-  </div>
+      <button
+        id="gallery-next-btn"
+        type="button"
+        class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white transition hover:border-emerald-400/40 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40">
+        <span>Next →</span>
+      </button>
+    </div>
+  </div>
 
-  <!-- Full-Screen Lightbox Modal -->
-  <div
-    id="gallery-lightbox"
-    role="dialog"
-    aria-modal="true"
-    aria-hidden="true"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/90 p-4 backdrop-blur-lg">
-    <div class="relative w-full max-w-4xl overflow-hidden rounded-3xl border border-white/15 bg-slate-900 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
-        <span id="lightbox-badge" class="font-mono text-xs text-emerald-300">photo_01</span>
-        <button
-          id="lightbox-close"
-          type="button"
-          aria-label="Close photo preview"
-          class="rounded-lg border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
-          Close ✕
-        </button>
-      </div>
+  <!-- Full-Screen Lightbox Modal -->
+  <div
+    id="gallery-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/90 p-4 backdrop-blur-lg">
+    <div class="relative w-full max-w-4xl overflow-hidden rounded-3xl border border-white/15 bg-slate-900 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
+        <span id="lightbox-badge" class="font-mono text-xs text-emerald-300">photo_01</span>
+        <button
+          id="lightbox-close"
+          type="button"
+          aria-label="Close photo preview"
+          class="rounded-lg border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Close ✕
+        </button>
+      </div>
 
-      <div class="relative flex max-h-[70vh] items-center justify-center bg-slate-950 p-3">
-        <img
-          id="lightbox-img"
-          src=""
-          alt="Full screen gallery photograph"
-          class="max-h-[66vh] w-auto rounded-2xl object-contain"
-        />
-      </div>
+      <div class="relative flex max-h-[70vh] items-center justify-center bg-slate-950 p-3">
+        <img
+          id="lightbox-img"
+          src=""
+          alt="Full screen gallery photograph"
+          class="max-h-[66vh] w-auto rounded-2xl object-contain"
+        />
+      </div>
 
-      <div class="flex flex-col justify-between gap-4 border-t border-white/10 p-5 sm:flex-row sm:items-center">
-        <div>
-          <h3 id="lightbox-title" class="font-display text-lg font-semibold text-white"></h3>
-          <p id="lightbox-caption" class="mt-1 text-sm text-slate-300"></p>
-        </div>
+      <div class="flex flex-col justify-between gap-4 border-t border-white/10 p-5 sm:flex-row sm:items-center">
+        <div>
+          <h3 id="lightbox-title" class="font-display text-lg font-semibold text-white"></h3>
+          <p id="lightbox-caption" class="mt-1 text-sm text-slate-300"></p>
+        </div>
 
-        <div class="flex shrink-0 items-center gap-2">
-          <button
-            id="lightbox-prev"
-            type="button"
-            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
-            ← Prev
-          </button>
-          <button
-            id="lightbox-next"
-            type="button"
-            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
-            Next →
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
+        <div class="flex shrink-0 items-center gap-2">
+          <button
+            id="lightbox-prev"
+            type="button"
+            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
+            ← Prev
+          </button>
+          <button
+            id="lightbox-next"
+            type="button"
+            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
+            Next →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- Gallery Album Script (photo_01 ... photo_250 with Exact Captions) -->
-  <script>
-    (function () {
-      const TOTAL_PHOTOS = 250;
-      const PHOTOS_PER_PAGE = 12;
-      const FILE_PREFIX = "photo_";
-      const FILE_EXT = ".jpg";
-      const FOLDER_PATH = "gallery";
+  <!-- Gallery Album Script (photo_01 ... photo_99, photo_100 ... photo_250 with Exact Captions) -->
+  <script>
+    (function () {
+      const TOTAL_PHOTOS = 250;
+      const PHOTOS_PER_PAGE = 12;
+      const FILE_PREFIX = "photo_";
+      const FILE_EXT = ".jpg";
+      const FOLDER_PATH = "gallery";
 
-      // Put each photo's exact fixed title, caption, and category by file base name (e.g., "photo_01")
-      const exactCaptions = {
-        photo_01: {
-          category: "campus",
-          title: "Photo 01 Title",
-          caption: "Exact fixed caption for photo_01."
-        },
-        photo_02: {
-          category: "events",
-          title: "Photo 02 Title",
-          caption: "Exact fixed caption for photo_02."
-        },
-        photo_03: {
-          category: "personal",
-          title: "Photo 03 Title",
-          caption: "Exact fixed caption for photo_03."
-        }
-        // Add photo_04 through photo_250 entries here with their exact captions
-      };
+      // Put each photo's exact fixed title, caption, and category by key (e.g., "photo_01", "photo_100", "photo_101")
+      const exactCaptions = {
+        photo_01: {
+          category: "campus",
+          title: "Photo 01 Title",
+          caption: "Exact fixed caption for photo_01."
+        },
+        photo_02: {
+          category: "events",
+          title: "Photo 02 Title",
+          caption: "Exact fixed caption for photo_02."
+        },
+        photo_100: {
+          category: "campus",
+          title: "Photo 100 Title",
+          caption: "Exact fixed caption for photo_100."
+        },
+        photo_101: {
+          category: "personal",
+          title: "Photo 101 Title",
+          caption: "Exact fixed caption for photo_101."
+        }
+        // Add entries for photo_01 through photo_250 here with their exact captions
+      };
 
-      const categoryLabels = {
-        campus: "Campus",
-        events: "Events & Tech",
-        personal: "Personal"
-      };
+      const categoryLabels = {
+        campus: "Campus",
+        events: "Events & Tech",
+        personal: "Personal"
+      };
 
-      function formatPhotoKey(num) {
-        // Uses 2 digits for 01..99 and 3 digits for 100..250 (e.g., photo_01, photo_09, photo_10, photo_100)
-        const numStr = num < 100 ? String(num).padStart(2, "0") : String(num);
-        return `${FILE_PREFIX}${numStr}`;
-      }
+      function formatPhotoKey(num) {
+        // 1..9 -> photo_01..photo_09; 10..99 -> photo_10..photo_99; 100..250 -> photo_100..photo_250
+        const numStr = num < 10 ? String(num).padStart(2, "0") : String(num);
+        return `${FILE_PREFIX}${numStr}`;
+      }
 
-      const allPhotos = Array.from({ length: TOTAL_PHOTOS }, (_, idx) => {
-        const num = idx + 1;
-        const key = formatPhotoKey(num);
-        const fileName = `${key}${FILE_EXT}`;
-        const entry = exactCaptions[key] || {};
+      const allPhotos = Array.from({ length: TOTAL_PHOTOS }, (_, idx) => {
+        const num = idx + 1;
+        const key = formatPhotoKey(num);
+        const fileName = `${key}${FILE_EXT}`;
+        const entry = exactCaptions[key] || {};
 
-        return {
-          id: num,
-          key: key,
-          fileName: fileName,
-          src: `${FOLDER_PATH}/${fileName}`,
-          category: entry.category && categoryLabels[entry.category] ? entry.category : "personal",
-          title: entry.title || key,
-          caption: entry.caption || ""
-        };
-      });
+        return {
+          id: num,
+          key: key,
+          fileName: fileName,
+          src: `${FOLDER_PATH}/${fileName}`,
+          category: entry.category && categoryLabels[entry.category] ? entry.category : "personal",
+          title: entry.title || key,
+          caption: entry.caption || ""
+        };
+      });
 
-      let currentFilter = "all";
-      let currentPage = 1;
-      let activeLightboxIndex = 0;
+      let currentFilter = "all";
+      let currentPage = 1;
+      let activeLightboxIndex = 0;
 
-      const gridEl = document.getElementById("gallery-grid");
-      const counterEl = document.getElementById("gallery-counter");
-      const prevBtn = document.getElementById("gallery-prev-btn");
-      const nextBtn = document.getElementById("gallery-next-btn");
-      const pageNumbersEl = document.getElementById("gallery-page-numbers");
-      const filterBtns = document.querySelectorAll(".gallery-filter-btn");
+      const gridEl = document.getElementById("gallery-grid");
+      const counterEl = document.getElementById("gallery-counter");
+      const prevBtn = document.getElementById("gallery-prev-btn");
+      const nextBtn = document.getElementById("gallery-next-btn");
+      const pageNumbersEl = document.getElementById("gallery-page-numbers");
+      const filterBtns = document.querySelectorAll(".gallery-filter-btn");
 
-      const lightbox = document.getElementById("gallery-lightbox");
-      const lightboxImg = document.getElementById("lightbox-img");
-      const lightboxBadge = document.getElementById("lightbox-badge");
-      const lightboxTitle = document.getElementById("lightbox-title");
-      const lightboxCaption = document.getElementById("lightbox-caption");
+      const lightbox = document.getElementById("gallery-lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxBadge = document.getElementById("lightbox-badge");
+      const lightboxTitle = document.getElementById("lightbox-title");
+      const lightboxCaption = document.getElementById("lightbox-caption");
 
-      function getFilteredPhotos() {
-        if (currentFilter === "all") return allPhotos;
-        return allPhotos.filter((item) => item.category === currentFilter);
-      }
+      function getFilteredPhotos() {
+        if (currentFilter === "all") return allPhotos;
+        return allPhotos.filter((item) => item.category === currentFilter);
+      }
 
-      function renderGallery() {
-        const filtered = getFilteredPhotos();
-        const totalItems = filtered.length;
-        const totalPages = Math.max(1, Math.ceil(totalItems / PHOTOS_PER_PAGE));
+      function renderGallery() {
+        const filtered = getFilteredPhotos();
+        const totalItems = filtered.length;
+        const totalPages = Math.max(1, Math.ceil(totalItems / PHOTOS_PER_PAGE));
 
-        if (currentPage > totalPages) currentPage = totalPages;
+        if (currentPage > totalPages) currentPage = totalPages;
 
-        const startIdx = (currentPage - 1) * PHOTOS_PER_PAGE;
-        const endIdx = Math.min(startIdx + PHOTOS_PER_PAGE, totalItems);
-        const pageItems = filtered.slice(startIdx, endIdx);
+        const startIdx = (currentPage - 1) * PHOTOS_PER_PAGE;
+        const endIdx = Math.min(startIdx + PHOTOS_PER_PAGE, totalItems);
+        const pageItems = filtered.slice(startIdx, endIdx);
 
-        counterEl.textContent = `Showing ${totalItems === 0 ? 0 : startIdx + 1}–${endIdx} of ${totalItems} photos`;
+        counterEl.textContent = `Showing ${totalItems === 0 ? 0 : startIdx + 1}–${endIdx} of ${totalItems} photos`;
 
-        gridEl.innerHTML = pageItems
-          .map(
-            (photo, idxOnPage) => `
-            <figure
-              data-filtered-index="${startIdx + idxOnPage}"
-              class="gallery-item glass-card group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-slate-900/75 p-3 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40">
-              <div class="mb-2.5 flex items-center justify-between font-mono text-[11px] text-emerald-300/90">
-                <span>${photo.key}</span>
-                <span class="rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] text-slate-300">
-                  ${categoryLabels[photo.category]}
-                </span>
-              </div>
-              <div class="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10 bg-slate-950">
-                <img
-                  src="${photo.src}"
-                  alt="${photo.title}"
-                  loading="lazy"
-                  decoding="async"
-                  class="h-full w-full object-cover object-center transition duration-500 group-hover:scale-105"
-                />
-              </div>
-              <figcaption class="mt-3">
-                <h3 class="truncate font-display text-sm font-semibold text-white">${photo.title}</h3>
-                <p class="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-400">${photo.caption}</p>
-              </figcaption>
-            </figure>
-          `
-          )
-          .join("");
+        gridEl.innerHTML = pageItems
+          .map(
+            (photo, idxOnPage) => `
+            <figure
+              data-filtered-index="${startIdx + idxOnPage}"
+              class="gallery-item glass-card group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-slate-900/75 p-3 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40">
+              <div class="mb-2.5 flex items-center justify-between font-mono text-[11px] text-emerald-300/90">
+                <span>${photo.key}</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] text-slate-300">
+                  ${categoryLabels[photo.category]}
+                </span>
+              </div>
+              <div class="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10 bg-slate-950">
+                <img
+                  src="${photo.src}"
+                  alt="${photo.title}"
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-cover object-center transition duration-500 group-hover:scale-105"
+                />
+              </div>
+              <figcaption class="mt-3">
+                <h3 class="truncate font-display text-sm font-semibold text-white">${photo.title}</h3>
+                <p class="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-400">${photo.caption}</p>
+              </figcaption>
+            </figure>
+          `
+          )
+          .join("");
 
-        gridEl.querySelectorAll(".gallery-item").forEach((card) => {
-          card.addEventListener("click", () => {
-            const idx = Number(card.getAttribute("data-filtered-index"));
-            openLightbox(idx);
-          });
-        });
+        gridEl.querySelectorAll(".gallery-item").forEach((card) => {
+          card.addEventListener("click", () => {
+            const idx = Number(card.getAttribute("data-filtered-index"));
+            openLightbox(idx);
+          });
+        });
 
-        prevBtn.disabled = currentPage <= 1;
-        nextBtn.disabled = currentPage >= totalPages;
+        prevBtn.disabled = currentPage <= 1;
+        nextBtn.disabled = currentPage >= totalPages;
 
-        renderPageNumbers(totalPages);
-      }
+        renderPageNumbers(totalPages);
+      }
 
-      function renderPageNumbers(totalPages) {
-        const pages = [];
-        for (let p = 1; p <= totalPages; p++) {
-          if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1) {
-            pages.push(p);
-          } else if (pages[pages.length - 1] !== "...") {
-            pages.push("...");
-          }
-        }
+      function renderPageNumbers(totalPages) {
+        const pages = [];
+        for (let p = 1; p <= totalPages; p++) {
+          if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1) {
+            pages.push(p);
+          } else if (pages[pages.length - 1] !== "...") {
+            pages.push("...");
+          }
+        }
 
-        pageNumbersEl.innerHTML = pages
-          .map((p) => {
-            if (p === "...") {
-              return `<span class="px-2 font-mono text-xs text-slate-500">...</span>`;
-            }
-            const activeClass =
-              p === currentPage
-                ? "bg-emerald-400 text-slate-950 font-semibold"
-                : "border border-white/10 bg-white/5 text-slate-300 hover:border-emerald-400/40 hover:text-white";
-            return `<button type="button" data-page="${p}" class="gallery-page-btn h-8 min-w-[2rem] rounded-lg px-2 font-mono text-xs transition ${activeClass}">${p}</button>`;
-          })
-          .join("");
+        pageNumbersEl.innerHTML = pages
+          .map((p) => {
+            if (p === "...") {
+              return `<span class="px-2 font-mono text-xs text-slate-500">...</span>`;
+            }
+            const activeClass =
+              p === currentPage
+                ? "bg-emerald-400 text-slate-950 font-semibold"
+                : "border border-white/10 bg-white/5 text-slate-300 hover:border-emerald-400/40 hover:text-white";
+            return `<button type="button" data-page="${p}" class="gallery-page-btn h-8 min-w-[2rem] rounded-lg px-2 font-mono text-xs transition ${activeClass}">${p}</button>`;
+          })
+          .join("");
 
-        pageNumbersEl.querySelectorAll(".gallery-page-btn").forEach((btn) => {
-          btn.addEventListener("click", () => {
-            currentPage = Number(btn.getAttribute("data-page"));
-            renderGallery();
-            document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
-          });
-        });
-      }
+        pageNumbersEl.querySelectorAll(".gallery-page-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            currentPage = Number(btn.getAttribute("data-page"));
+            renderGallery();
+            document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        });
+      }
 
-      function openLightbox(filteredIdx) {
-        const filtered = getFilteredPhotos();
-        if (!filtered.length) return;
-        activeLightboxIndex = (filteredIdx + filtered.length) % filtered.length;
-        const photo = filtered[activeLightboxIndex];
+      function openLightbox(filteredIdx) {
+        const filtered = getFilteredPhotos();
+        if (!filtered.length) return;
+        activeLightboxIndex = (filteredIdx + filtered.length) % filtered.length;
+        const photo = filtered[activeLightboxIndex];
 
-        lightboxImg.src = photo.src;
-        lightboxImg.alt = photo.title;
-        lightboxBadge.textContent = `${photo.key} • ${categoryLabels[photo.category]}`;
-        lightboxTitle.textContent = photo.title;
-        lightboxCaption.textContent = photo.caption;
+        lightboxImg.src = photo.src;
+        lightboxImg.alt = photo.title;
+        lightboxBadge.textContent = `${photo.key} • ${categoryLabels[photo.category]}`;
+        lightboxTitle.textContent = photo.title;
+        lightboxCaption.textContent = photo.caption;
 
-        lightbox.classList.remove("hidden");
-        lightbox.classList.add("flex");
-        lightbox.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
-      }
+        lightbox.classList.remove("hidden");
+        lightbox.classList.add("flex");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
 
-      function closeLightbox() {
-        lightbox.classList.add("hidden");
-        lightbox.classList.remove("flex");
-        lightbox.setAttribute("aria-hidden", "true");
-        document.body.style.overflow = "";
-      }
+      function closeLightbox() {
+        lightbox.classList.add("hidden");
+        lightbox.classList.remove("flex");
+        lightbox.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
 
-      filterBtns.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          currentFilter = btn.getAttribute("data-filter");
-          currentPage = 1;
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentFilter = btn.getAttribute("data-filter");
+          currentPage = 1;
 
-          filterBtns.forEach((b) => {
-            b.className =
-              "gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white";
-          });
-          btn.className =
-            "gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition";
+          filterBtns.forEach((b) => {
+            b.className =
+              "gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white";
+          });
+          btn.className =
+            "gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition";
 
-          renderGallery();
-        });
-      });
+          renderGallery();
+        });
+      });
 
-      prevBtn.addEventListener("click", () => {
-        if (currentPage > 1) {
-          currentPage--;
-          renderGallery();
-          document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-      });
+      prevBtn.addEventListener("click", () => {
+        if (currentPage > 1) {
+          currentPage--;
+          renderGallery();
+          document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
 
-      nextBtn.addEventListener("click", () => {
-        const totalPages = Math.ceil(getFilteredPhotos().length / PHOTOS_PER_PAGE);
-        if (currentPage < totalPages) {
-          currentPage++;
-          renderGallery();
-          document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
-        }
-      });
+      nextBtn.addEventListener("click", () => {
+        const totalPages = Math.ceil(getFilteredPhotos().length / PHOTOS_PER_PAGE);
+        if (currentPage < totalPages) {
+          currentPage++;
+          renderGallery();
+          document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
 
-      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
-      document.getElementById("lightbox-prev").addEventListener("click", () => openLightbox(activeLightboxIndex - 1));
-      document.getElementById("lightbox-next").addEventListener("click", () => openLightbox(activeLightboxIndex + 1));
+      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev").addEventListener("click", () => openLightbox(activeLightboxIndex - 1));
+      document.getElementById("lightbox-next").addEventListener("click", () => openLightbox(activeLightboxIndex + 1));
 
-      lightbox.addEventListener("click", (e) => {
-        if (e.target === lightbox) closeLightbox();
-      });
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
 
-      document.addEventListener("keydown", (e) => {
-        if (lightbox.classList.contains("hidden")) return;
-        if (e.key === "Escape") closeLightbox();
-        if (e.key === "ArrowLeft") openLightbox(activeLightboxIndex - 1);
-        if (e.key === "ArrowRight") openLightbox(activeLightboxIndex + 1);
-      });
+      document.addEventListener("keydown", (e) => {
+        if (lightbox.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox(activeLightboxIndex - 1);
+        if (e.key === "ArrowRight") openLightbox(activeLightboxIndex + 1);
+      });
 
-      renderGallery();
-    })();
-  </script>
+      renderGallery();
+    })();
+  </script>
 </section>
-
     
 
 
-<!-- 8. Contact Section -->
-    <section id="contact" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 sm:mb-12">
-          <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-400">06 // Direct Contact &amp; Socials</p>
-          <h2 class="section-title mt-2 font-bold tracking-tight text-white">
-            Contact Me
-          </h2>
-          <p class="mt-3 max-w-2xl text-sm text-slate-400 sm:text-base">
-            Connect via phone, email, or any of my social and developer profiles below.
-          </p>
-        </div>
-
-        <div class="grid gap-6 sm:gap-8 lg:grid-cols-12">
-          <!-- Left Column: Click-to-Copy Phone & Email + Social Links -->
-          <div class="min-w-0 space-y-4 lg:col-span-5">
-            <!-- Click-to-Copy Phone -->
-            <div class="glass-card flex items-center justify-between gap-3 rounded-2xl p-4 sm:p-5">
-              <div class="min-w-0">
-                <p class="font-mono text-[11px] uppercase text-slate-400">Phone</p>
-                <a href="tel:+8801721608109" class="mt-1 block truncate text-sm font-semibold text-white transition hover:text-sky-400">
-                  01721-608109
-                </a>
-              </div>
-              <button type="button" onclick="copyText('01721-608109', 'Phone number copied to clipboard!')" class="shrink-0 cursor-pointer rounded-xl border border-sky-400/35 bg-sky-400/10 px-3.5 py-2 font-mono text-xs font-semibold text-sky-300 transition hover:bg-sky-400/20">
-                Copy
-              </button>
-            </div>
-
-            <!-- Click-to-Copy Email -->
-            <div class="glass-card flex items-center justify-between gap-3 rounded-2xl p-4 sm:p-5">
-              <div class="min-w-0">
-                <p class="font-mono text-[11px] uppercase text-slate-400">Email</p>
-                <a href="mailto:wahidurrahmannihal@gmail.com" class="mt-1 block truncate text-sm font-semibold text-white transition hover:text-emerald-400">
-                  wahidurrahmannihal@gmail.com
-                </a>
-              </div>
-              <button type="button" onclick="copyText('wahidurrahmannihal@gmail.com', 'Email copied to clipboard!')" class="shrink-0 cursor-pointer rounded-xl border border-emerald-500/35 bg-emerald-500/10 px-3.5 py-2 font-mono text-xs font-semibold text-emerald-300 transition hover:bg-emerald-500/20">
-                Copy
-              </button>
-            </div>
-
-            <!-- Social & Developer Profiles Card -->
-            <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4">
-              <div>
-                <p class="font-mono text-[11px] uppercase text-slate-400">Location</p>
-                <p class="mt-0.5 text-sm font-semibold text-white">Rajshahi, Bangladesh</p>
-              </div>
-
-              <div class="border-t border-slate-800/80 pt-3.5">
-                <p class="font-mono text-[11px] uppercase text-slate-400">Social &amp; Profiles</p>
-                <div class="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" class="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-700/80 bg-slate-900/80 px-3.5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-emerald-400/50 hover:text-white">
-                    <span class="flex min-w-0 items-center gap-2">
-                      <svg class="h-4 w-4 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
-                      </svg>
-                      <span class="truncate">GitHub</span>
-                    </span>
-                    <span class="shrink-0 font-mono text-[10px] text-emerald-400">&#8599;</span>
-                  </a>
-
-                  <a href="https://www.linkedin.com/in/md-wahidur-rahman-nihal-866a992b8" target="_blank" rel="noopener noreferrer" class="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-700/80 bg-slate-900/80 px-3.5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-sky-400/50 hover:text-white">
-                    <span class="flex min-w-0 items-center gap-2">
-                      <svg class="h-4 w-4 shrink-0 text-sky-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-                      </svg>
-                      <span class="truncate">LinkedIn</span>
-                    </span>
-                    <span class="shrink-0 font-mono text-[10px] text-sky-400">&#8599;</span>
-                  </a>
-
-                  <a href="https://x.com/WahidurRah22181" target="_blank" rel="noopener noreferrer" class="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-700/80 bg-slate-900/80 px-3.5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-slate-500 hover:text-white">
-                    <span class="flex min-w-0 items-center gap-2">
-                      <svg class="h-3.5 w-3.5 shrink-0 text-slate-100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                      </svg>
-                      <span class="truncate">X</span>
-                    </span>
-                    <span class="shrink-0 font-mono text-[10px] text-slate-400">&#8599;</span>
-                  </a>
-
-                  <a href="https://www.instagram.com/wr_nihal?hvrq=ZGd3NXh0a3o3cHVk" target="_blank" rel="noopener noreferrer" class="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-700/80 bg-slate-900/80 px-3.5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-pink-400/50 hover:text-white">
-                    <span class="flex min-w-0 items-center gap-2">
-                      <svg class="h-4 w-4 shrink-0 text-pink-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm4.25 3.75A4.75 4.75 0 1 1 7.25 12 4.75 4.75 0 0 1 12 7.25Zm0 1.5A3.25 3.25 0 1 0 15.25 12 3.25 3.25 0 0 0 12 8.75Zm5.38-2.63a1.12 1.12 0 1 1-1.12 1.12 1.12 1.12 0 0 1 1.12-1.12Z"/>
-                      </svg>
-                      <span class="truncate">Instagram</span>
-                    </span>
-                    <span class="shrink-0 font-mono text-[10px] text-pink-400">&#8599;</span>
-                  </a>
-
-                  <a href="https://www.facebook.com/share/1CR9YV2hFK/" target="_blank" rel="noopener noreferrer" class="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-700/80 bg-slate-900/80 px-3.5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-blue-400/50 hover:text-white sm:col-span-2">
-                    <span class="flex min-w-0 items-center gap-2">
-                      <svg class="h-4 w-4 shrink-0 text-blue-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-                      </svg>
-                      <span class="truncate">Facebook</span>
-                    </span>
-                    <span class="shrink-0 font-mono text-[10px] text-blue-400">&#8599;</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-
-           <!-- Right Column: Email Composer Form -->
-          <div class="glass-card min-w-0 rounded-2xl p-5 sm:p-8 lg:col-span-7">
-            <h3 class="text-lg font-bold text-white">Send an Email</h3>
-            <p class="mt-1 text-xs text-slate-400">Opens your email client addressed to wahidurrahmannihal@gmail.com</p>
-
-            <form id="contact-form" class="mt-5 space-y-4">
-              <div class="grid gap-4 sm:grid-cols-2">
-                <div class="min-w-0">
-                  <label for="sender-name" class="block text-xs font-medium text-slate-300">Your Name</label>
-                  <input id="sender-name" type="text" required placeholder="Your name" class="mt-1.5 w-full rounded-xl border border-slate-700 bg-[#070b14] px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none" />
-                </div>
-                <div class="min-w-0">
-                  <label for="sender-email" class="block text-xs font-medium text-slate-300">Your Email</label>
-                  <input id="sender-email" type="email" required placeholder="you@example.com" class="mt-1.5 w-full rounded-xl border border-slate-700 bg-[#070b14] px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none" />
-                </div>
-              </div>
-
-              <div class="min-w-0">
-                <label for="sender-subject" class="block text-xs font-medium text-slate-300">Subject</label>
-                <input id="sender-subject" type="text" required placeholder="Opportunity / Inquiry" class="mt-1.5 w-full rounded-xl border border-slate-700 bg-[#070b14] px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none" />
-              </div>
-
-              <div class="min-w-0">
-                <label for="sender-message" class="block text-xs font-medium text-slate-300">Message</label>
-                <textarea id="sender-message" rows="4" required placeholder="Write your message..." class="mt-1.5 w-full rounded-xl border border-slate-700 bg-[#070b14] px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-emerald-500 focus:outline-none"></textarea>
-              </div>
-
-              <button type="submit" class="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-emerald-500 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 sm:w-auto">
-                <span>Compose Email</span>
-                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
-                </svg>
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 9. Clean Footer -->
-  <footer class="border-t border-slate-800/80 bg-[#050810] py-8 sm:py-10">
-    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
-      <div class="flex min-w-0 items-center gap-2.5">
-        <span class="relative flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-full border border-emerald-400/40 bg-emerald-500/10">
-          <img
-            src="avatar.jpg"
-            alt="Wahidur Rahman Avatar"
-            style="object-fit: cover; object-position: top center;"
-            class="h-full w-full"
-            onerror="this.style.display='none'; document.getElementById('footer-avatar-fallback').classList.remove('hidden');"
-          />
-          <span id="footer-avatar-fallback" class="hidden font-mono text-[10px] font-bold text-emerald-400">WRN</span>
-        </span>
-        <p class="text-center text-xs text-slate-400 sm:text-left">
-          &copy; 2025&ndash;2026 Md Wahidur Rahman. All rights reserved.
-        </p>
-      </div>
-
-      <div class="flex flex-wrap items-center justify-center gap-3.5 text-xs text-slate-400 sm:gap-4">
-        <a href="https://github.com/niiihal" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1.5 transition hover:text-white">
-          <svg class="h-3.5 w-3.5 text-slate-200" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
-          </svg>
-          <span>GitHub</span>
-        </a>
-
-        <a href="https://www.linkedin.com/in/md-wahidur-rahman-nihal-866a992b8" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1.5 transition hover:text-white">
-          <svg class="h-3.5 w-3.5 text-sky-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-          </svg>
-          <span>LinkedIn</span>
-        </a>
-
-        <a href="https://x.com/WahidurRah22181" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1.5 transition hover:text-white">
-          <svg class="h-3 w-3 text-slate-200" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-          </svg>
-          <span>X</span>
-        </a>
-
-        <a href="https://www.instagram.com/wr_nihal?hvrq=ZGd3NXh0a3o3cHVk" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1.5 transition hover:text-pink-400">
-          <svg class="h-3.5 w-3.5 text-pink-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm4.25 3.75A4.75 4.75 0 1 1 7.25 12 4.75 4.75 0 0 1 12 7.25Zm0 1.5A3.25 3.25 0 1 0 15.25 12 3.25 3.25 0 0 0 12 8.75Zm5.38-2.63a1.12 1.12 0 1 1-1.12 1.12 1.12 1.12 0 0 1 1.12-1.12Z"/>
-          </svg>
-          <span>Instagram</span>
-        </a>
-
-        <a href="https://www.facebook.com/share/1CR9YV2hFK/" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1.5 transition hover:text-blue-400">
-          <svg class="h-3.5 w-3.5 text-blue-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-          </svg>
-          <span>Facebook</span>
-        </a>
-
-        <a href="#top" aria-label="Scroll to top" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-slate-800 bg-[#0b1120] text-slate-300 transition hover:border-sky-400/50 hover:text-sky-400">
-          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
-          </svg>
-        </a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Toast Notification -->
-  <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-4 opacity-0 transition-all duration-300">
-    <div class="flex items-center gap-2.5 rounded-xl border border-emerald-500/40 bg-[#0b1120] px-4 py-3 text-xs font-medium text-emerald-300 shadow-2xl">
-      <svg class="h-4 w-4 shrink-0 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-      </svg>
-      <span id="toast-message">Copied to clipboard!</span>
-    </div>
-  </div>
-
-  <script>
-    // Mobile & Tablet Drawer Menu Toggle
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const menuIconOpen = document.getElementById('menu-icon-open');
-    const menuIconClose = document.getElementById('menu-icon-close');
-
-    mobileMenuBtn.addEventListener('click', () => {
-      const isHidden = mobileMenu.classList.toggle('hidden');
-      menuIconOpen.classList.toggle('hidden', !isHidden);
-      menuIconClose.classList.toggle('hidden', isHidden);
-    });
-
-    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-        menuIconOpen.classList.remove('hidden');
-        menuIconClose.classList.add('hidden');
-      });
-    });
-
-    // Reliable Contact Me & Section Scroll Handler
-    function scrollToSection(selector) {
-      const target = document.querySelector(selector);
-      if (!target) return;
-
-      target.classList.add('visible');
-      const headerHeight = document.querySelector('header')?.offsetHeight || 72;
-      const offsetTop = target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
-
-      window.scrollTo({
-        top: Math.max(0, offsetTop),
-        behavior: 'smooth'
-      });
-
-      const nameInput = target.querySelector('#sender-name');
-      if (nameInput) {
-        setTimeout(() => {
-          try {
-            nameInput.focus({ preventScroll: true });
-          } catch (_) {}
-        }, 400);
-      }
-    }
-
-    document.querySelectorAll('[data-scroll-target]').forEach((btn) => {
-      btn.addEventListener('click', (e) => {
-        e.preventDefault();
-        const selector = btn.getAttribute('data-scroll-target');
-        mobileMenu.classList.add('hidden');
-        menuIconOpen.classList.remove('hidden');
-        menuIconClose.classList.add('hidden');
-        scrollToSection(selector);
-      });
-    });
-
-  // Toast Notification Helper
-    let toastTimeout;
-    function showToast(message) {
-      const toast = document.getElementById('toast');
-      const toastMsg = document.getElementById('toast-message');
-      toastMsg.textContent = message;
-      toast.classList.remove('opacity-0', 'translate-y-4');
-      toast.classList.add('opacity-100', 'translate-y-0');
-
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
-        toast.classList.add('opacity-0', 'translate-y-4');
-        toast.classList.remove('opacity-100', 'translate-y-0');
-      }, 2600);
-    }
-
-    // Clipboard Copy Helper
-    function copyText(text, successMsg) {
-      try {
-        const tempInput = document.createElement('textarea');
-        tempInput.value = text;
-        tempInput.style.position = 'fixed';
-        tempInput.style.opacity = '0';
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        document.execCommand('copy');
-        document.body.removeChild(tempInput);
-        showToast(successMsg);
-      } catch (err) {
-        showToast('Could not copy automatically.');
-      }
-    }
-
-    // Project Category Filter
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const filter = btn.getAttribute('data-filter');
-
-        filterButtons.forEach((b) => {
-          b.classList.remove('border-emerald-500/40', 'bg-emerald-500/15', 'text-emerald-300');
-          b.classList.add('border-slate-800', 'bg-[#0b1120]', 'text-slate-400');
-        });
-
-        btn.classList.remove('border-slate-800', 'bg-[#0b1120]', 'text-slate-400');
-        btn.classList.add('border-emerald-500/40', 'bg-emerald-500/15', 'text-emerald-300');
-
-        projectCards.forEach((card) => {
-          const category = card.getAttribute('data-category');
-          if (filter === 'all' || category === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      });
-    });
-
-    // Contact Form Mailto Handler
-    document.getElementById('contact-form').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('sender-name').value.trim();
-      const email = document.getElementById('sender-email').value.trim();
-      const subject = document.getElementById('sender-subject').value.trim();
-      const message = document.getElementById('sender-message').value.trim();
-
-      const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-      const mailtoUrl = `mailto:wahidurrahmannihal@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
-      showToast('Opening your email app...');
-      window.location.href = mailtoUrl;
-    });
-
-    // Smooth Scroll Reveal Animation
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08 }
-    );
-
-    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-  </script>
-</body>
-</html>
-  
     
-    
-    
-
-
-
-
-    
-
-
-              
