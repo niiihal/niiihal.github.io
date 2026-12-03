@@ -1134,6 +1134,401 @@
 </section>
 
 
+    <!-- Gallery Section (250-Photo Interactive Album with Filters, Pagination & Lightbox) -->
+<section id="gallery" class="relative overflow-hidden py-20 sm:py-24">
+  <style>
+    @keyframes gallerySparkleDrift {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.35;
+      }
+      50% {
+        transform: translate3d(6px, -12px, 0) scale(1.25);
+        opacity: 0.85;
+      }
+    }
+
+    @keyframes galleryBadgePulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.25);
+      }
+      50% {
+        box-shadow: 0 0 0 8px rgba(52, 211, 153, 0);
+      }
+    }
+
+    .gallery-sparkle {
+      animation: gallerySparkleDrift 4.8s ease-in-out infinite;
+    }
+
+    .gallery-pin-dot {
+      animation: galleryBadgePulse 2.8s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gallery-sparkle,
+      .gallery-pin-dot {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Subtle Ambient Decorative Sparkles -->
+  <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div class="gallery-sparkle absolute left-[8%] top-16 h-2.5 w-2.5 rounded-full bg-emerald-300/60 blur-[0.5px]"></div>
+    <div class="gallery-sparkle absolute right-[12%] top-28 h-2 w-2 rounded-full bg-teal-300/60" style="animation-delay: 1.2s;"></div>
+    <div class="gallery-sparkle absolute left-[22%] bottom-20 h-2 w-2 rounded-full bg-emerald-400/50" style="animation-delay: 2.1s;"></div>
+    <div class="gallery-sparkle absolute right-[18%] bottom-16 h-3 w-3 rounded-full bg-emerald-200/40" style="animation-delay: 0.7s;"></div>
+  </div>
+
+  <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
+          <span class="gallery-pin-dot h-2 w-2 rounded-full bg-emerald-400"></span>
+          <span>250-Photo Digital Album</span>
+        </div>
+        <h2 class="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          Gallery
+        </h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-slate-400">
+        A complete photo archive capturing memorable milestones, campus days, conferences, and personal moments.
+      </p>
+    </div>
+
+    <!-- Filter Tabs & Photo Counter Bar -->
+    <div class="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-slate-900/60 p-3 backdrop-blur-md">
+      <div id="gallery-filters" class="flex flex-wrap items-center gap-2">
+        <button type="button" data-filter="all" class="gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition">
+          All Photos
+        </button>
+        <button type="button" data-filter="campus" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Campus
+        </button>
+        <button type="button" data-filter="events" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Events &amp; Tech
+        </button>
+        <button type="button" data-filter="personal" class="gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Personal
+        </button>
+      </div>
+
+      <div id="gallery-counter" class="px-2 font-mono text-xs text-emerald-300">
+        Showing 1–12 of 250 photos
+      </div>
+    </div>
+
+    <!-- Dynamic Photo Grid -->
+    <div id="gallery-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+      <!-- Cards are injected automatically by JavaScript -->
+    </div>
+
+    <!-- Pagination Controls -->
+    <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+      <button
+        id="gallery-prev-btn"
+        type="button"
+        class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white transition hover:border-emerald-400/40 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40">
+        <span>← Previous</span>
+      </button>
+
+      <div id="gallery-page-numbers" class="flex flex-wrap items-center justify-center gap-1.5">
+        <!-- Page numbers injected automatically -->
+      </div>
+
+      <button
+        id="gallery-next-btn"
+        type="button"
+        class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white transition hover:border-emerald-400/40 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40">
+        <span>Next →</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div
+    id="gallery-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/90 p-4 backdrop-blur-lg">
+    <div class="relative w-full max-w-4xl overflow-hidden rounded-3xl border border-white/15 bg-slate-900 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
+        <span id="lightbox-badge" class="font-mono text-xs text-emerald-300">Photo #001</span>
+        <button
+          id="lightbox-close"
+          type="button"
+          aria-label="Close photo preview"
+          class="rounded-lg border border-white/10 bg-white/5 px-3 py-1 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white">
+          Close ✕
+        </button>
+      </div>
+
+      <div class="relative flex max-h-[70vh] items-center justify-center bg-slate-950 p-3">
+        <img
+          id="lightbox-img"
+          src=""
+          alt="Full screen gallery memory"
+          class="max-h-[66vh] w-auto rounded-2xl object-contain"
+        />
+      </div>
+
+      <div class="flex flex-col justify-between gap-4 border-t border-white/10 p-5 sm:flex-row sm:items-center">
+        <div>
+          <h3 id="lightbox-title" class="font-display text-lg font-semibold text-white"></h3>
+          <p id="lightbox-caption" class="mt-1 text-sm text-slate-300"></p>
+        </div>
+
+        <div class="flex shrink-0 items-center gap-2">
+          <button
+            id="lightbox-prev"
+            type="button"
+            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
+            ← Prev
+          </button>
+          <button
+            id="lightbox-next"
+            type="button"
+            class="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2 font-mono text-xs text-white transition hover:border-emerald-400/40">
+            Next →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Album Script (250 Photos Management) -->
+  <script>
+    (function () {
+      const TOTAL_PHOTOS = 250;
+      const PHOTOS_PER_PAGE = 12;
+
+      // Custom captions & categories for specific photos (you can add more here anytime)
+      const customMeta = {
+        1: { category: "campus", title: "Varendra University Campus", caption: "Memorable milestone day at Varendra University, Rajshahi." },
+        2: { category: "events", title: "UCICS 2025 Conference", caption: "Active participation in the Undergraduate Conference on Intelligent Computing and Systems." },
+        3: { category: "events", title: "Career Development Seminar", caption: "Insights on real-life graduate opportunities at Varendra University Career Center." },
+        4: { category: "campus", title: "CSE Department Memories", caption: "Moments with classmates and faculty from the Department of Computer Science & Engineering." },
+        5: { category: "personal", title: "Rajshahi Evening Walk", caption: "A peaceful evening moment capturing everyday inspiration." }
+      };
+
+      const categoryCycle = ["campus", "events", "personal"];
+      const categoryLabels = {
+        campus: "Campus",
+        events: "Events & Tech",
+        personal: "Personal"
+      };
+
+      // Build all 250 photo objects automatically
+      const allPhotos = Array.from({ length: TOTAL_PHOTOS }, (_, idx) => {
+        const num = idx + 1;
+        const padded = String(num).padStart(3, "0");
+        const meta = customMeta[num];
+        const fallbackCat = categoryCycle[idx % categoryCycle.length];
+
+        return {
+          id: num,
+          paddedId: padded,
+          src: `gallery/photo-${padded}.jpg`,
+          category: meta ? meta.category : fallbackCat,
+          title: meta ? meta.title : `Memorable Moment #${padded}`,
+          caption: meta ? meta.caption : `Captured snapshot #${padded} from my personal & academic journey.`
+        };
+      });
+
+      let currentFilter = "all";
+      let currentPage = 1;
+      let activeLightboxIndex = 0;
+
+      const gridEl = document.getElementById("gallery-grid");
+      const counterEl = document.getElementById("gallery-counter");
+      const prevBtn = document.getElementById("gallery-prev-btn");
+      const nextBtn = document.getElementById("gallery-next-btn");
+      const pageNumbersEl = document.getElementById("gallery-page-numbers");
+      const filterBtns = document.querySelectorAll(".gallery-filter-btn");
+
+      const lightbox = document.getElementById("gallery-lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxBadge = document.getElementById("lightbox-badge");
+      const lightboxTitle = document.getElementById("lightbox-title");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+
+      function getFilteredPhotos() {
+        if (currentFilter === "all") return allPhotos;
+        return allPhotos.filter((item) => item.category === currentFilter);
+      }
+
+      function renderGallery() {
+        const filtered = getFilteredPhotos();
+        const totalItems = filtered.length;
+        const totalPages = Math.max(1, Math.ceil(totalItems / PHOTOS_PER_PAGE));
+
+        if (currentPage > totalPages) currentPage = totalPages;
+
+        const startIdx = (currentPage - 1) * PHOTOS_PER_PAGE;
+        const endIdx = Math.min(startIdx + PHOTOS_PER_PAGE, totalItems);
+        const pageItems = filtered.slice(startIdx, endIdx);
+
+        counterEl.textContent = `Showing ${totalItems === 0 ? 0 : startIdx + 1}–${endIdx} of ${totalItems} photos`;
+
+        gridEl.innerHTML = pageItems
+          .map(
+            (photo, idxOnPage) => `
+            <figure
+              data-filtered-index="${startIdx + idxOnPage}"
+              class="gallery-item glass-card group cursor-pointer overflow-hidden rounded-2xl border border-white/10 bg-slate-900/75 p-3 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40">
+              <div class="mb-2.5 flex items-center justify-between font-mono text-[11px] text-emerald-300/90">
+                <span>#${photo.paddedId}</span>
+                <span class="rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] text-slate-300">
+                  ${categoryLabels[photo.category]}
+                </span>
+              </div>
+              <div class="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10 bg-slate-950">
+                <img
+                  src="${photo.src}"
+                  alt="${photo.title}"
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-cover object-center transition duration-500 group-hover:scale-105"
+                />
+              </div>
+              <figcaption class="mt-3">
+                <h3 class="truncate font-display text-sm font-semibold text-white">${photo.title}</h3>
+                <p class="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-400">${photo.caption}</p>
+              </figcaption>
+            </figure>
+          `
+          )
+          .join("");
+
+        // Attach click handlers to open lightbox
+        gridEl.querySelectorAll(".gallery-item").forEach((card) => {
+          card.addEventListener("click", () => {
+            const idx = Number(card.getAttribute("data-filtered-index"));
+            openLightbox(idx);
+          });
+        });
+
+        // Update Pagination Buttons
+        prevBtn.disabled = currentPage <= 1;
+        nextBtn.disabled = currentPage >= totalPages;
+
+        renderPageNumbers(totalPages);
+      }
+
+      function renderPageNumbers(totalPages) {
+        const pages = [];
+        for (let p = 1; p <= totalPages; p++) {
+          if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1) {
+            pages.push(p);
+          } else if (pages[pages.length - 1] !== "...") {
+            pages.push("...");
+          }
+        }
+
+        pageNumbersEl.innerHTML = pages
+          .map((p) => {
+            if (p === "...") {
+              return `<span class="px-2 font-mono text-xs text-slate-500">...</span>`;
+            }
+            const activeClass =
+              p === currentPage
+                ? "bg-emerald-400 text-slate-950 font-semibold"
+                : "border border-white/10 bg-white/5 text-slate-300 hover:border-emerald-400/40 hover:text-white";
+            return `<button type="button" data-page="${p}" class="gallery-page-btn h-8 min-w-[2rem] rounded-lg px-2 font-mono text-xs transition ${activeClass}">${p}</button>`;
+          })
+          .join("");
+
+        pageNumbersEl.querySelectorAll(".gallery-page-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            currentPage = Number(btn.getAttribute("data-page"));
+            renderGallery();
+            document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        });
+      }
+
+      function openLightbox(filteredIdx) {
+        const filtered = getFilteredPhotos();
+        if (!filtered.length) return;
+        activeLightboxIndex = (filteredIdx + filtered.length) % filtered.length;
+        const photo = filtered[activeLightboxIndex];
+
+        lightboxImg.src = photo.src;
+        lightboxImg.alt = photo.title;
+        lightboxBadge.textContent = `Photo #${photo.paddedId} • ${categoryLabels[photo.category]}`;
+        lightboxTitle.textContent = photo.title;
+        lightboxCaption.textContent = photo.caption;
+
+        lightbox.classList.remove("hidden");
+        lightbox.classList.add("flex");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.add("hidden");
+        lightbox.classList.remove("flex");
+        lightbox.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentFilter = btn.getAttribute("data-filter");
+          currentPage = 1;
+
+          filterBtns.forEach((b) => {
+            b.className =
+              "gallery-filter-btn rounded-xl border border-white/10 bg-white/5 px-3.5 py-2 font-mono text-xs text-slate-300 transition hover:border-emerald-400/40 hover:text-white";
+          });
+          btn.className =
+            "gallery-filter-btn rounded-xl bg-emerald-400 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition";
+
+          renderGallery();
+        });
+      });
+
+      prevBtn.addEventListener("click", () => {
+        if (currentPage > 1) {
+          currentPage--;
+          renderGallery();
+          document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      nextBtn.addEventListener("click", () => {
+        const totalPages = Math.ceil(getFilteredPhotos().length / PHOTOS_PER_PAGE);
+        if (currentPage < totalPages) {
+          currentPage++;
+          renderGallery();
+          document.getElementById("gallery").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev").addEventListener("click", () => openLightbox(activeLightboxIndex - 1));
+      document.getElementById("lightbox-next").addEventListener("click", () => openLightbox(activeLightboxIndex + 1));
+
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (lightbox.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") openLightbox(activeLightboxIndex - 1);
+        if (e.key === "ArrowRight") openLightbox(activeLightboxIndex + 1);
+      });
+
+      renderGallery();
+    })();
+  </script>
+</section>
+    
+
 
 <!-- 8. Contact Section -->
     <section id="contact" class="reveal border-t border-slate-800/70 py-16 sm:py-20 lg:py-24">
